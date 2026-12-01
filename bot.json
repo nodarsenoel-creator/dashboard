@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:23:30",
+ "updated": "2026-12-01T18:38:29",
  "creado": "2026-10-22",
  "libros": {
   "principal": {
@@ -25,7 +25,7 @@
   },
   "sombra": {
    "cash": 7674.0,
-   "equity": 12634.5,
+   "equity": 12616.0,
    "pnl_realizado": 0,
    "abiertas": [
     {
@@ -40,8 +40,8 @@
      "expiry": "2026-12-11",
      "note": "sin flip (forward-test)",
      "dte": 10,
-     "mark": 49.605000000000004,
-     "pnl_abierto": 2634.5
+     "mark": 49.419999999999995,
+     "pnl_abierto": 2616.0
     }
    ],
    "cerrados": []
@@ -709,8 +709,8 @@
      "entry_spot": 553.6400146484375,
      "expiry": "2027-02-19",
      "dte": 80,
-     "mark": 12.424999999999997,
-     "pnl_abierto": 522.5,
+     "mark": 11.700000000000003,
+     "pnl_abierto": 450.0,
      "target": 13.600000000000001
     }
    ],
@@ -764,8 +764,8 @@
      "entry_spot": 309.1400146484375,
      "expiry": "2026-12-18",
      "dte": 17,
-     "mark": 7.100000000000001,
-     "pnl_abierto": 275.0,
+     "mark": 7.199999999999999,
+     "pnl_abierto": 285.0,
      "target": 7.175
     },
     {
@@ -782,8 +782,8 @@
      "entry_spot": 67.77999877929688,
      "expiry": "2026-12-18",
      "dte": 17,
-     "mark": 1.7,
-     "pnl_abierto": -15.0,
+     "mark": 1.6500000000000001,
+     "pnl_abierto": -20.0,
      "target": 3.425
     },
     {
@@ -800,8 +800,8 @@
      "entry_spot": 346.2699890136719,
      "expiry": "2026-12-18",
      "dte": 17,
-     "mark": 7.299999999999997,
-     "pnl_abierto": 270.0,
+     "mark": 7.25,
+     "pnl_abierto": 265.0,
      "target": 7.300000000000001
     }
    ],
