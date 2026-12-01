@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:42:12",
+ "updated": "2026-12-01T18:01:18",
  "creado": "2026-10-22",
  "libros": {
   "principal": {
@@ -46,6 +46,46 @@
   }
  },
  "runs": [
+  {
+   "fecha": "2026-12-01",
+   "spot": 739.05,
+   "rsi": 49.6,
+   "flip": null,
+   "flip_ok": null,
+   "senales": {
+    "rebote_piso": false,
+    "rebote_techo": false,
+    "boll": false
+   },
+   "acciones": [
+    "[swing] SALIDA CRM spread call 210/230 -> salida antes de earnings, P&L $-370.00"
+   ],
+   "avisos": [],
+   "libros": {
+    "principal": {
+     "equity": 10000.0,
+     "cash": 10000.0,
+     "abiertas": 0,
+     "trades_cerrados": 1,
+     "pnl_realizado": -0.5
+    },
+    "sombra": {
+     "equity": 12657.0,
+     "cash": 12657.0,
+     "abiertas": 0,
+     "trades_cerrados": 1,
+     "pnl_realizado": 2657.0
+    },
+    "swing": {
+     "equity": 9555.0,
+     "cash": 8865.0,
+     "abiertas": 1,
+     "trades_cerrados": 7,
+     "pnl_realizado": -508.0
+    }
+   },
+   "dry": false
+  },
   {
    "fecha": "2026-12-01",
    "spot": 739.05,
@@ -499,68 +539,13 @@
     }
    },
    "dry": false
-  },
-  {
-   "fecha": "2026-11-12",
-   "spot": 757.12,
-   "rsi": 48.5,
-   "flip": null,
-   "flip_ok": null,
-   "senales": {
-    "rebote_piso": false,
-    "rebote_techo": false,
-    "boll": false
-   },
-   "acciones": [],
-   "avisos": [],
-   "libros": {
-    "principal": {
-     "equity": 10000.0,
-     "cash": 10000.0,
-     "abiertas": 0,
-     "trades_cerrados": 1,
-     "pnl_realizado": -0.5
-    },
-    "sombra": {
-     "equity": 10000.0,
-     "cash": 10000.0,
-     "abiertas": 0,
-     "trades_cerrados": 0,
-     "pnl_realizado": 0
-    },
-    "swing": {
-     "equity": 9752.0,
-     "cash": 8107.0,
-     "abiertas": 2,
-     "trades_cerrados": 5,
-     "pnl_realizado": -210.0
-    }
-   },
-   "dry": false
   }
  ],
  "swing": {
-  "cash": 8240.0,
-  "equity": 9862.0,
-  "pnl_realizado": -138.0,
+  "cash": 8865.0,
+  "equity": 9555.0,
+  "pnl_realizado": -508.0,
   "abiertas": [
-   {
-    "strategy": "ESCANER",
-    "symbol": "CRM",
-    "side": "call",
-    "estructura": "spread",
-    "k_long": 210.0,
-    "k_short": 230.0,
-    "debit": 9.95,
-    "entry_date": "2026-11-05",
-    "entry_spot": 222.41000366210938,
-    "expiry": "2027-03-19",
-    "target": 252.42,
-    "note": "esc\u00e1ner: alcista spread, delta 0.65, IV/HV 0.85 \u00b7 se\u00f1al del 2026-11-04",
-    "dte": 108,
-    "mark": null,
-    "pnl_abierto": null
-   },
    {
     "strategy": "ESCANER",
     "symbol": "XOM",
@@ -575,11 +560,26 @@
     "target": 188.5,
     "note": "esc\u00e1ner: alcista spread, delta 0.62, IV/HV 1.12 \u00b7 se\u00f1al del 2026-11-09",
     "dte": 136,
-    "mark": null,
-    "pnl_abierto": null
+    "mark": 6.899999999999999,
+    "pnl_abierto": 63.0
    }
   ],
   "cerrados": [
+   {
+    "strategy": "ESCANER",
+    "symbol": "CRM",
+    "side": "call",
+    "estructura": "spread",
+    "k_long": 210.0,
+    "k_short": 230.0,
+    "debit": 9.95,
+    "entry_date": "2026-11-05",
+    "exit_date": "2026-12-01",
+    "exit_value": 6.25,
+    "pnl": -370.0,
+    "motivo": "salida antes de earnings",
+    "note": "esc\u00e1ner: alcista spread, delta 0.65, IV/HV 0.85 \u00b7 se\u00f1al del 2026-11-04"
+   },
    {
     "strategy": "ESCANER",
     "symbol": "XOM",
@@ -690,9 +690,9 @@
   {
    "estrategia": "ESCANER spread",
    "libro": "swing",
-   "trades": 6,
+   "trades": 7,
    "ganados": 3,
-   "pnl": -138.0
+   "pnl": -508.0
   }
  ],
  "otros_libros": [
