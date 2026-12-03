@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:42:09",
+ "updated": "2026-12-03T14:39:10",
  "creado": "2026-10-22",
  "libros": {
   "principal": {
@@ -539,7 +539,7 @@
  ],
  "swing": {
   "cash": 8865.0,
-  "equity": 9542.5,
+  "equity": 9533.0,
   "pnl_realizado": -508.0,
   "abiertas": [
    {
@@ -555,9 +555,9 @@
     "expiry": "2027-04-16",
     "target": 188.5,
     "note": "esc\u00e1ner: alcista spread, delta 0.62, IV/HV 1.12 \u00b7 se\u00f1al del 2026-11-09",
-    "dte": 135,
-    "mark": 6.775,
-    "pnl_abierto": 50.5
+    "dte": 134,
+    "mark": 6.68,
+    "pnl_abierto": 41.0
    }
   ],
   "cerrados": [
@@ -697,9 +697,9 @@
    "titulo": "Libro RSI20 (papel) \u2014 sustituye a Mag-7",
    "archivado": false,
    "cash": 454.8,
-   "equity": 1592.3,
+   "equity": 1679.8,
    "pnl_realizado": 174.8,
-   "last_bar_date": "2026-12-01",
+   "last_bar_date": "2026-12-02",
    "abiertas": [
     {
      "symbol": "CAT",
@@ -714,9 +714,9 @@
      "entry_date": "2026-11-05",
      "entry_spot": 553.6400146484375,
      "expiry": "2027-02-19",
-     "dte": 79,
-     "mark": 12.25,
-     "pnl_abierto": 505.0,
+     "dte": 78,
+     "mark": 10.489999999999995,
+     "pnl_abierto": 329.0,
      "target": 13.600000000000001
     }
    ],
@@ -751,10 +751,10 @@
    "key": "piso",
    "titulo": "Libro PISO rebote multi-acci\u00f3n (papel)",
    "archivado": false,
-   "cash": 9006.7,
-   "equity": 10251.7,
-   "pnl_realizado": 34.2,
-   "last_bar_date": "2026-12-01",
+   "cash": 9789.1,
+   "equity": 10189.1,
+   "pnl_realizado": 356.6,
+   "last_bar_date": "2026-12-02",
    "abiertas": [
     {
      "symbol": "ADM",
@@ -769,28 +769,10 @@
      "entry_date": "2026-11-18",
      "entry_spot": 67.77999877929688,
      "expiry": "2026-12-18",
-     "dte": 16,
-     "mark": 1.4,
-     "pnl_abierto": -45.0,
+     "dte": 15,
+     "mark": 1.25,
+     "pnl_abierto": -60.0,
      "target": 3.425
-    },
-    {
-     "symbol": "MPC",
-     "ticker": "MPC",
-     "strategy": "PISO",
-     "side": "call",
-     "k_long": 350.0,
-     "k_short": 360.0,
-     "estructura": null,
-     "shares": null,
-     "debit": 4.600000000000001,
-     "entry_date": "2026-11-25",
-     "entry_spot": 346.2699890136719,
-     "expiry": "2026-12-18",
-     "dte": 16,
-     "mark": 7.849999999999994,
-     "pnl_abierto": 325.0,
-     "target": 7.300000000000001
     },
     {
      "symbol": "WSM",
@@ -805,9 +787,9 @@
      "entry_date": "2026-12-01",
      "entry_spot": 199.72000122070312,
      "expiry": "2026-12-18",
-     "dte": 16,
-     "mark": 2.6000000000000005,
-     "pnl_abierto": -122.5,
+     "dte": 15,
+     "mark": 2.38,
+     "pnl_abierto": -144.5,
      "target": 6.9125
     }
    ],
@@ -907,6 +889,18 @@
      "exit_date": "2026-12-01",
      "motivo": "ganancia_50pct",
      "pnl": 282.4
+    },
+    {
+     "symbol": "MPC",
+     "ticker": "MPC",
+     "side": "call",
+     "k_long": "350.0",
+     "k_short": "360.0",
+     "estructura": null,
+     "entry_date": "2026-11-25",
+     "exit_date": "2026-12-02",
+     "motivo": "ganancia_50pct",
+     "pnl": 322.4
     }
    ]
   },
@@ -917,7 +911,7 @@
    "cash": 9819.56,
    "equity": 9819.56,
    "pnl_realizado": -180.43,
-   "last_bar_date": "2026-12-01",
+   "last_bar_date": "2026-12-02",
    "abiertas": [],
    "cerrados": []
   },
@@ -928,7 +922,7 @@
    "cash": 9969.9,
    "equity": 9969.9,
    "pnl_realizado": 0.0,
-   "last_bar_date": "2026-12-01",
+   "last_bar_date": "2026-12-02",
    "abiertas": [],
    "cerrados": []
   },
@@ -969,7 +963,7 @@
    "cash": 3978.3,
    "equity": 3978.3,
    "pnl_realizado": -1021.7,
-   "last_bar_date": "2026-12-01",
+   "last_bar_date": "2026-12-02",
    "abiertas": [],
    "cerrados": [
     {
@@ -7204,7 +7198,7 @@
    "cash": 5000.0,
    "equity": 5000.0,
    "pnl_realizado": 0.0,
-   "last_bar_date": "2026-12-01",
+   "last_bar_date": "2026-12-02",
    "abiertas": [],
    "cerrados": []
   }
