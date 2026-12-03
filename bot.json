@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:08:32",
+ "updated": "2026-12-03T16:23:31",
  "creado": "2026-10-22",
  "libros": {
   "principal": {
@@ -539,7 +539,7 @@
  ],
  "swing": {
   "cash": 8865.0,
-  "equity": 9512.5,
+  "equity": 9517.5,
   "pnl_realizado": -508.0,
   "abiertas": [
    {
@@ -556,8 +556,8 @@
     "target": 188.5,
     "note": "esc\u00e1ner: alcista spread, delta 0.62, IV/HV 1.12 \u00b7 se\u00f1al del 2026-11-09",
     "dte": 134,
-    "mark": 6.475000000000001,
-    "pnl_abierto": 20.5
+    "mark": 6.5249999999999995,
+    "pnl_abierto": 25.5
    }
   ],
   "cerrados": [
@@ -715,8 +715,8 @@
      "entry_spot": 553.6400146484375,
      "expiry": "2027-02-19",
      "dte": 78,
-     "mark": 11.049999999999997,
-     "pnl_abierto": 385.0,
+     "mark": 11.474999999999994,
+     "pnl_abierto": 427.5,
      "target": 13.600000000000001
     }
    ],
@@ -770,8 +770,8 @@
      "entry_spot": 67.77999877929688,
      "expiry": "2026-12-18",
      "dte": 15,
-     "mark": 1.075,
-     "pnl_abierto": -77.5,
+     "mark": 1.0250000000000001,
+     "pnl_abierto": -82.5,
      "target": 3.425
     },
     {
@@ -788,8 +788,8 @@
      "entry_spot": 199.72000122070312,
      "expiry": "2026-12-18",
      "dte": 15,
-     "mark": 1.7750000000000004,
-     "pnl_abierto": -205.0,
+     "mark": 1.8500000000000003,
+     "pnl_abierto": -197.5,
      "target": 6.9125
     }
    ],
