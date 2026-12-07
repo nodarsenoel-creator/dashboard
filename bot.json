@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:42:08",
+ "updated": "2026-12-07T14:38:29",
  "creado": "2026-10-22",
  "libros": {
   "principal": {
@@ -551,7 +551,7 @@
     "expiry": "2027-04-16",
     "target": 188.5,
     "note": "esc\u00e1ner: alcista spread, delta 0.62, IV/HV 1.12 \u00b7 se\u00f1al del 2026-11-09",
-    "dte": 133,
+    "dte": 130,
     "mark": 6.199999999999999,
     "pnl_abierto": -7.0
    }
@@ -693,9 +693,9 @@
    "titulo": "Libro RSI20 (papel) \u2014 sustituye a Mag-7",
    "archivado": false,
    "cash": 454.8,
-   "equity": 1689.8,
+   "equity": 1657.3,
    "pnl_realizado": 174.8,
-   "last_bar_date": "2026-12-03",
+   "last_bar_date": "2026-12-04",
    "abiertas": [
     {
      "symbol": "CAT",
@@ -710,9 +710,9 @@
      "entry_date": "2026-11-05",
      "entry_spot": 553.6400146484375,
      "expiry": "2027-02-19",
-     "dte": 77,
-     "mark": 12.024999999999991,
-     "pnl_abierto": 482.5,
+     "dte": 74,
+     "mark": 4.719999999999999,
+     "pnl_abierto": -248.0,
      "target": 13.600000000000001
     }
    ],
@@ -747,10 +747,10 @@
    "key": "piso",
    "titulo": "Libro PISO rebote multi-acci\u00f3n (papel)",
    "archivado": false,
-   "cash": 9789.1,
-   "equity": 10139.1,
+   "cash": 9546.6,
+   "equity": 10089.1,
    "pnl_realizado": 356.6,
-   "last_bar_date": "2026-12-03",
+   "last_bar_date": "2026-12-04",
    "abiertas": [
     {
      "symbol": "ADM",
@@ -765,9 +765,9 @@
      "entry_date": "2026-11-18",
      "entry_spot": 67.77999877929688,
      "expiry": "2026-12-18",
-     "dte": 14,
-     "mark": 0.7249999999999999,
-     "pnl_abierto": -112.5,
+     "dte": 11,
+     "mark": 0.8,
+     "pnl_abierto": -105.0,
      "target": 3.425
     },
     {
@@ -783,10 +783,28 @@
      "entry_date": "2026-12-01",
      "entry_spot": 199.72000122070312,
      "expiry": "2026-12-18",
-     "dte": 14,
-     "mark": 2.2750000000000004,
-     "pnl_abierto": -155.0,
+     "dte": 11,
+     "mark": 2.4000000000000004,
+     "pnl_abierto": -142.5,
      "target": 6.9125
+    },
+    {
+     "symbol": "COIN",
+     "ticker": "COIN",
+     "strategy": "PISO",
+     "side": "call",
+     "k_long": 90.0,
+     "k_short": 95.0,
+     "estructura": null,
+     "shares": null,
+     "debit": 2.425,
+     "entry_date": "2026-12-04",
+     "entry_spot": 91.31999969482422,
+     "expiry": "2026-12-24",
+     "dte": 17,
+     "mark": 2.3099999999999996,
+     "pnl_abierto": -11.5,
+     "target": 3.7125
     }
    ],
    "cerrados": [
@@ -907,7 +925,7 @@
    "cash": 9819.56,
    "equity": 9819.56,
    "pnl_realizado": -180.43,
-   "last_bar_date": "2026-12-03",
+   "last_bar_date": "2026-12-04",
    "abiertas": [],
    "cerrados": []
   },
@@ -918,7 +936,7 @@
    "cash": 9969.9,
    "equity": 9969.9,
    "pnl_realizado": 0.0,
-   "last_bar_date": "2026-12-03",
+   "last_bar_date": "2026-12-04",
    "abiertas": [],
    "cerrados": []
   },
@@ -959,7 +977,7 @@
    "cash": 3978.3,
    "equity": 3978.3,
    "pnl_realizado": -1021.7,
-   "last_bar_date": "2026-12-03",
+   "last_bar_date": "2026-12-04",
    "abiertas": [],
    "cerrados": [
     {
@@ -7446,7 +7464,7 @@
    "cash": 5000.0,
    "equity": 5000.0,
    "pnl_realizado": 0.0,
-   "last_bar_date": "2026-12-03",
+   "last_bar_date": "2026-12-04",
    "abiertas": [],
    "cerrados": []
   }
