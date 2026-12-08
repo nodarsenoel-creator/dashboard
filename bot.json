@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:53:35",
+ "updated": "2026-12-08T16:08:32",
  "creado": "2026-10-22",
  "libros": {
   "principal": {
@@ -775,8 +775,8 @@
      "entry_spot": 67.77999877929688,
      "expiry": "2026-12-18",
      "dte": 10,
-     "mark": 0.27499999999999997,
-     "pnl_abierto": -157.5,
+     "mark": 0.22500000000000003,
+     "pnl_abierto": -162.5,
      "target": 3.425
     },
     {
@@ -793,8 +793,8 @@
      "entry_spot": 199.72000122070312,
      "expiry": "2026-12-18",
      "dte": 10,
-     "mark": 1.05,
-     "pnl_abierto": -277.5,
+     "mark": 1.2000000000000002,
+     "pnl_abierto": -262.5,
      "target": 6.9125
     },
     {
@@ -811,8 +811,8 @@
      "entry_spot": 91.31999969482422,
      "expiry": "2026-12-24",
      "dte": 16,
-     "mark": 3.2,
-     "pnl_abierto": 77.5,
+     "mark": 3.3499999999999996,
+     "pnl_abierto": 92.5,
      "target": 3.7125
     }
    ],
@@ -1020,9 +1020,9 @@
    "titulo": "Libro Stoch+RSI 1H multistock (papel)",
    "archivado": false,
    "cash": 148652.15,
-   "equity": 109792.6,
+   "equity": 107561.59,
    "pnl_realizado": 148652.15,
-   "last_bar_date": "2026-12-07T15:30:00-05:00",
+   "last_bar_date": "2026-12-08T09:30:00-05:00",
    "abiertas": [
     {
      "symbol": "AAPL",
@@ -1038,8 +1038,8 @@
      "entry_spot": 344.9599914550781,
      "expiry": null,
      "dte": null,
-     "mark": 352.1720886230469,
-     "pnl_abierto": 209.07,
+     "mark": 352.3299865722656,
+     "pnl_abierto": 213.65,
      "target": null
     },
     {
@@ -1056,8 +1056,8 @@
      "entry_spot": 106.62999725341795,
      "expiry": null,
      "dte": null,
-     "mark": 105.20999908447266,
-     "pnl_abierto": -133.17,
+     "mark": 105.38999938964844,
+     "pnl_abierto": -116.29,
      "target": null
     },
     {
@@ -1074,8 +1074,8 @@
      "entry_spot": 228.3249969482422,
      "expiry": null,
      "dte": null,
-     "mark": 220.9600067138672,
-     "pnl_abierto": -322.57,
+     "mark": 219.13499450683597,
+     "pnl_abierto": -402.5,
      "target": null
     },
     {
@@ -1092,8 +1092,8 @@
      "entry_spot": 358.6300048828125,
      "expiry": null,
      "dte": null,
-     "mark": 340.44000244140625,
-     "pnl_abierto": -507.21,
+     "mark": 340.95001220703125,
+     "pnl_abierto": -492.99,
      "target": null
     },
     {
@@ -1110,8 +1110,8 @@
      "entry_spot": 67.75,
      "expiry": null,
      "dte": null,
-     "mark": 64.2300033569336,
-     "pnl_abierto": -519.56,
+     "mark": 64.18000030517578,
+     "pnl_abierto": -526.94,
      "target": null
     },
     {
@@ -1128,8 +1128,8 @@
      "entry_spot": 249.30999755859372,
      "expiry": null,
      "dte": null,
-     "mark": 242.6499938964844,
-     "pnl_abierto": -267.14,
+     "mark": 241.2400054931641,
+     "pnl_abierto": -323.69,
      "target": null
     },
     {
@@ -1146,8 +1146,8 @@
      "entry_spot": 124.37999725341795,
      "expiry": null,
      "dte": null,
-     "mark": 125.36000061035156,
-     "pnl_abierto": 78.79,
+     "mark": 124.87999725341795,
+     "pnl_abierto": 40.2,
      "target": null
     },
     {
@@ -1164,8 +1164,8 @@
      "entry_spot": 79.30999755859375,
      "expiry": null,
      "dte": null,
-     "mark": 78.87999725341797,
-     "pnl_abierto": -54.22,
+     "mark": 79.09500122070312,
+     "pnl_abierto": -27.11,
      "target": null
     },
     {
@@ -1182,8 +1182,8 @@
      "entry_spot": 317.7149963378906,
      "expiry": null,
      "dte": null,
-     "mark": 314.5050048828125,
-     "pnl_abierto": -101.03,
+     "mark": 314.4100036621094,
+     "pnl_abierto": -104.02,
      "target": null
     },
     {
@@ -1200,8 +1200,8 @@
      "entry_spot": 89.88999938964844,
      "expiry": null,
      "dte": null,
-     "mark": 82.18000030517578,
-     "pnl_abierto": -857.71,
+     "mark": 80.93000030517578,
+     "pnl_abierto": -996.77,
      "target": null
     },
     {
@@ -1218,8 +1218,8 @@
      "entry_spot": 157.24000549316406,
      "expiry": null,
      "dte": null,
-     "mark": 156.1699981689453,
-     "pnl_abierto": -68.05,
+     "mark": 155.4600067138672,
+     "pnl_abierto": -113.2,
      "target": null
     },
     {
@@ -1236,8 +1236,8 @@
      "entry_spot": 261.7799987792969,
      "expiry": null,
      "dte": null,
-     "mark": 267.7950134277344,
-     "pnl_abierto": 229.77,
+     "mark": 267.7349853515625,
+     "pnl_abierto": 227.48,
      "target": null
     },
     {
@@ -1254,8 +1254,8 @@
      "entry_spot": 186.52999877929688,
      "expiry": null,
      "dte": null,
-     "mark": 188.91000366210935,
-     "pnl_abierto": 127.59,
+     "mark": 189.30499267578125,
+     "pnl_abierto": 148.77,
      "target": null
     },
     {
@@ -1272,8 +1272,8 @@
      "entry_spot": 310.5799865722656,
      "expiry": null,
      "dte": null,
-     "mark": 318.823486328125,
-     "pnl_abierto": 265.42,
+     "mark": 316.17999267578125,
+     "pnl_abierto": 180.31,
      "target": null
     },
     {
@@ -1290,8 +1290,8 @@
      "entry_spot": 502.6000061035156,
      "expiry": null,
      "dte": null,
-     "mark": 494.1549987792969,
-     "pnl_abierto": -168.03,
+     "mark": 491.2799987792969,
+     "pnl_abierto": -225.23,
      "target": null
     },
     {
@@ -1308,8 +1308,8 @@
      "entry_spot": 257.0,
      "expiry": null,
      "dte": null,
-     "mark": 259.17498779296875,
-     "pnl_abierto": 84.63,
+     "mark": 257.67999267578125,
+     "pnl_abierto": 26.46,
      "target": null
     },
     {
@@ -1326,8 +1326,8 @@
      "entry_spot": 333.3999938964844,
      "expiry": null,
      "dte": null,
-     "mark": 335.82000732421875,
-     "pnl_abierto": 72.59,
+     "mark": 333.92999267578125,
+     "pnl_abierto": 15.9,
      "target": null
     },
     {
@@ -1344,8 +1344,8 @@
      "entry_spot": 44.65999984741211,
      "expiry": null,
      "dte": null,
-     "mark": 44.209999084472656,
-     "pnl_abierto": -100.76,
+     "mark": 44.345001220703125,
+     "pnl_abierto": -70.53,
      "target": null
     },
     {
@@ -1362,8 +1362,8 @@
      "entry_spot": 314.010009765625,
      "expiry": null,
      "dte": null,
-     "mark": 312.0400085449219,
-     "pnl_abierto": -62.74,
+     "mark": 312.07501220703125,
+     "pnl_abierto": -61.62,
      "target": null
     },
     {
@@ -1380,8 +1380,8 @@
      "entry_spot": 76.1500015258789,
      "expiry": null,
      "dte": null,
-     "mark": 76.09500122070312,
-     "pnl_abierto": -7.22,
+     "mark": 75.30000305175781,
+     "pnl_abierto": -111.62,
      "target": null
     },
     {
@@ -1398,8 +1398,8 @@
      "entry_spot": 116.90499877929688,
      "expiry": null,
      "dte": null,
-     "mark": 117.8249969482422,
-     "pnl_abierto": 78.7,
+     "mark": 118.9000015258789,
+     "pnl_abierto": 170.65,
      "target": null
     },
     {
@@ -1416,8 +1416,8 @@
      "entry_spot": 37.747501373291016,
      "expiry": null,
      "dte": null,
-     "mark": 36.58000183105469,
-     "pnl_abierto": -309.29,
+     "mark": 36.27000045776367,
+     "pnl_abierto": -391.42,
      "target": null
     },
     {
@@ -1434,8 +1434,26 @@
      "entry_spot": 39.89500045776367,
      "expiry": null,
      "dte": null,
-     "mark": 38.380001068115234,
-     "pnl_abierto": -379.75,
+     "mark": 39.27999877929688,
+     "pnl_abierto": -154.16,
+     "target": null
+    },
+    {
+     "symbol": "ARES",
+     "ticker": "ARES",
+     "strategy": "StochRSI",
+     "side": "call",
+     "k_long": null,
+     "k_short": null,
+     "estructura": null,
+     "shares": 76.03984805489591,
+     "debit": 131.50999450683594,
+     "entry_date": "2026-12-08T09:30:00-05:00",
+     "entry_spot": 131.50999450683594,
+     "expiry": null,
+     "dte": null,
+     "mark": 131.50999450683594,
+     "pnl_abierto": 0.0,
      "target": null
     },
     {
@@ -1452,8 +1470,8 @@
      "entry_spot": 172.02000427246094,
      "expiry": null,
      "dte": null,
-     "mark": 170.8300018310547,
-     "pnl_abierto": -69.18,
+     "mark": 171.2550048828125,
+     "pnl_abierto": -44.47,
      "target": null
     },
     {
@@ -1470,8 +1488,8 @@
      "entry_spot": 185.18499755859372,
      "expiry": null,
      "dte": null,
-     "mark": 184.4550018310547,
-     "pnl_abierto": -39.42,
+     "mark": 184.8800048828125,
+     "pnl_abierto": -16.47,
      "target": null
     },
     {
@@ -1488,8 +1506,8 @@
      "entry_spot": 3230.635009765625,
      "expiry": null,
      "dte": null,
-     "mark": 3187.449951171875,
-     "pnl_abierto": -133.67,
+     "mark": 3105.7099609375,
+     "pnl_abierto": -386.69,
      "target": null
     },
     {
@@ -1506,8 +1524,8 @@
      "entry_spot": 165.28390502929688,
      "expiry": null,
      "dte": null,
-     "mark": 163.97000122070312,
-     "pnl_abierto": -79.49,
+     "mark": 163.3000030517578,
+     "pnl_abierto": -120.03,
      "target": null
     },
     {
@@ -1524,8 +1542,8 @@
      "entry_spot": 49.29499816894531,
      "expiry": null,
      "dte": null,
-     "mark": 46.52999877929688,
-     "pnl_abierto": -560.91,
+     "mark": 46.470001220703125,
+     "pnl_abierto": -573.08,
      "target": null
     },
     {
@@ -1542,8 +1560,8 @@
      "entry_spot": 25.46500015258789,
      "expiry": null,
      "dte": null,
-     "mark": 26.84000015258789,
-     "pnl_abierto": 539.96,
+     "mark": 26.81999969482422,
+     "pnl_abierto": 532.1,
      "target": null
     },
     {
@@ -1560,8 +1578,8 @@
      "entry_spot": 99.12999725341795,
      "expiry": null,
      "dte": null,
-     "mark": 101.9499969482422,
-     "pnl_abierto": 284.47,
+     "mark": 102.7699966430664,
+     "pnl_abierto": 367.19,
      "target": null
     },
     {
@@ -1578,8 +1596,8 @@
      "entry_spot": 214.8699951171875,
      "expiry": null,
      "dte": null,
-     "mark": 218.3249969482422,
-     "pnl_abierto": 160.79,
+     "mark": 219.05499267578125,
+     "pnl_abierto": 194.77,
      "target": null
     },
     {
@@ -1596,8 +1614,8 @@
      "entry_spot": 97.23593139648438,
      "expiry": null,
      "dte": null,
-     "mark": 88.81500244140625,
-     "pnl_abierto": -866.03,
+     "mark": 88.01000213623047,
+     "pnl_abierto": -948.82,
      "target": null
     },
     {
@@ -1614,8 +1632,8 @@
      "entry_spot": 150.63999938964844,
      "expiry": null,
      "dte": null,
-     "mark": 153.4149932861328,
-     "pnl_abierto": 184.21,
+     "mark": 151.89999389648438,
+     "pnl_abierto": 83.64,
      "target": null
     },
     {
@@ -1632,8 +1650,8 @@
      "entry_spot": 1176.3199462890625,
      "expiry": null,
      "dte": null,
-     "mark": 1122.1800537109375,
-     "pnl_abierto": -460.25,
+     "mark": 1118.8699951171875,
+     "pnl_abierto": -488.39,
      "target": null
     },
     {
@@ -1650,8 +1668,8 @@
      "entry_spot": 146.63999938964844,
      "expiry": null,
      "dte": null,
-     "mark": 144.02000427246094,
-     "pnl_abierto": -178.67,
+     "mark": 144.64999389648438,
+     "pnl_abierto": -135.71,
      "target": null
     },
     {
@@ -1668,8 +1686,8 @@
      "entry_spot": 185.1999969482422,
      "expiry": null,
      "dte": null,
-     "mark": 195.72999572753903,
-     "pnl_abierto": 568.57,
+     "mark": 196.0800018310547,
+     "pnl_abierto": 587.47,
      "target": null
     },
     {
@@ -1686,8 +1704,8 @@
      "entry_spot": 43.31499862670898,
      "expiry": null,
      "dte": null,
-     "mark": 43.93000030517578,
-     "pnl_abierto": 141.98,
+     "mark": 44.0099983215332,
+     "pnl_abierto": 160.45,
      "target": null
     },
     {
@@ -1704,8 +1722,8 @@
      "entry_spot": 116.43000030517578,
      "expiry": null,
      "dte": null,
-     "mark": 119.5,
-     "pnl_abierto": 263.68,
+     "mark": 120.0468978881836,
+     "pnl_abierto": 310.65,
      "target": null
     },
     {
@@ -1722,8 +1740,8 @@
      "entry_spot": 271.5799865722656,
      "expiry": null,
      "dte": null,
-     "mark": 267.6300048828125,
-     "pnl_abierto": -145.44,
+     "mark": 267.989990234375,
+     "pnl_abierto": -132.19,
      "target": null
     },
     {
@@ -1740,8 +1758,8 @@
      "entry_spot": 560.4400024414062,
      "expiry": null,
      "dte": null,
-     "mark": 557.3900146484375,
-     "pnl_abierto": -54.42,
+     "mark": 555.7050170898438,
+     "pnl_abierto": -84.49,
      "target": null
     },
     {
@@ -1758,8 +1776,8 @@
      "entry_spot": 28.30500030517578,
      "expiry": null,
      "dte": null,
-     "mark": 28.459999084472656,
-     "pnl_abierto": 54.76,
+     "mark": 28.78499984741211,
+     "pnl_abierto": 169.58,
      "target": null
     },
     {
@@ -1776,8 +1794,8 @@
      "entry_spot": 312.8949890136719,
      "expiry": null,
      "dte": null,
-     "mark": 302.9599914550781,
-     "pnl_abierto": -317.52,
+     "mark": 298.07000732421875,
+     "pnl_abierto": -473.8,
      "target": null
     },
     {
@@ -1794,8 +1812,8 @@
      "entry_spot": 240.6074981689453,
      "expiry": null,
      "dte": null,
-     "mark": 241.0,
-     "pnl_abierto": 16.31,
+     "mark": 238.34500122070312,
+     "pnl_abierto": -94.03,
      "target": null
     },
     {
@@ -1812,8 +1830,8 @@
      "entry_spot": 116.0500030517578,
      "expiry": null,
      "dte": null,
-     "mark": 117.58650207519533,
-     "pnl_abierto": 132.4,
+     "mark": 116.1999969482422,
+     "pnl_abierto": 12.92,
      "target": null
     },
     {
@@ -1830,8 +1848,8 @@
      "entry_spot": 63.34000015258789,
      "expiry": null,
      "dte": null,
-     "mark": 58.025001525878906,
-     "pnl_abierto": -839.12,
+     "mark": 58.2400016784668,
+     "pnl_abierto": -805.18,
      "target": null
     },
     {
@@ -1848,8 +1866,8 @@
      "entry_spot": 285.6549987792969,
      "expiry": null,
      "dte": null,
-     "mark": 270.0599975585937,
-     "pnl_abierto": -545.94,
+     "mark": 270.7049865722656,
+     "pnl_abierto": -523.36,
      "target": null
     },
     {
@@ -1866,8 +1884,8 @@
      "entry_spot": 97.0199966430664,
      "expiry": null,
      "dte": null,
-     "mark": 98.56099700927734,
-     "pnl_abierto": 158.83,
+     "mark": 98.95999908447266,
+     "pnl_abierto": 199.96,
      "target": null
     },
     {
@@ -1884,8 +1902,8 @@
      "entry_spot": 24.76499938964844,
      "expiry": null,
      "dte": null,
-     "mark": 27.125,
-     "pnl_abierto": 952.96,
+     "mark": 26.88500022888184,
+     "pnl_abierto": 856.05,
      "target": null
     },
     {
@@ -1902,8 +1920,8 @@
      "entry_spot": 431.3900146484375,
      "expiry": null,
      "dte": null,
-     "mark": 426.0499877929688,
-     "pnl_abierto": -123.79,
+     "mark": 426.1300048828125,
+     "pnl_abierto": -121.93,
      "target": null
     },
     {
@@ -1920,8 +1938,8 @@
      "entry_spot": 68.45999908447266,
      "expiry": null,
      "dte": null,
-     "mark": 61.915000915527344,
-     "pnl_abierto": -956.03,
+     "mark": 61.72999954223633,
+     "pnl_abierto": -983.06,
      "target": null
     },
     {
@@ -1938,8 +1956,8 @@
      "entry_spot": 193.5500030517578,
      "expiry": null,
      "dte": null,
-     "mark": 176.44000244140625,
-     "pnl_abierto": -884.01,
+     "mark": 176.13499450683594,
+     "pnl_abierto": -899.77,
      "target": null
     },
     {
@@ -1956,8 +1974,8 @@
      "entry_spot": 119.52999877929688,
      "expiry": null,
      "dte": null,
-     "mark": 97.9000015258789,
-     "pnl_abierto": -1809.59,
+     "mark": 96.4800033569336,
+     "pnl_abierto": -1928.39,
      "target": null
     },
     {
@@ -1974,8 +1992,8 @@
      "entry_spot": 58.66999816894531,
      "expiry": null,
      "dte": null,
-     "mark": 60.88999938964844,
-     "pnl_abierto": 378.39,
+     "mark": 60.64500045776367,
+     "pnl_abierto": 336.63,
      "target": null
     },
     {
@@ -1992,8 +2010,8 @@
      "entry_spot": 135.9199981689453,
      "expiry": null,
      "dte": null,
-     "mark": 135.89500427246094,
-     "pnl_abierto": -1.84,
+     "mark": 136.36000061035156,
+     "pnl_abierto": 32.37,
      "target": null
     },
     {
@@ -2010,8 +2028,8 @@
      "entry_spot": 30.98500061035156,
      "expiry": null,
      "dte": null,
-     "mark": 29.28499984741211,
-     "pnl_abierto": -548.65,
+     "mark": 29.4950008392334,
+     "pnl_abierto": -480.88,
      "target": null
     },
     {
@@ -2028,8 +2046,8 @@
      "entry_spot": 222.6000061035156,
      "expiry": null,
      "dte": null,
-     "mark": 220.8800048828125,
-     "pnl_abierto": -77.27,
+     "mark": 220.55999755859372,
+     "pnl_abierto": -91.64,
      "target": null
     },
     {
@@ -2046,8 +2064,8 @@
      "entry_spot": 207.1000061035156,
      "expiry": null,
      "dte": null,
-     "mark": 211.8300018310547,
-     "pnl_abierto": 228.39,
+     "mark": 211.9250030517578,
+     "pnl_abierto": 232.98,
      "target": null
     },
     {
@@ -2064,8 +2082,8 @@
      "entry_spot": 81.33999633789062,
      "expiry": null,
      "dte": null,
-     "mark": 80.19000244140625,
-     "pnl_abierto": -141.38,
+     "mark": 79.38999938964844,
+     "pnl_abierto": -239.73,
      "target": null
     },
     {
@@ -2082,8 +2100,8 @@
      "entry_spot": 77.26499938964844,
      "expiry": null,
      "dte": null,
-     "mark": 76.7750015258789,
-     "pnl_abierto": -63.42,
+     "mark": 76.7249984741211,
+     "pnl_abierto": -69.89,
      "target": null
     },
     {
@@ -2100,8 +2118,8 @@
      "entry_spot": 131.3699951171875,
      "expiry": null,
      "dte": null,
-     "mark": 137.67999267578125,
-     "pnl_abierto": 480.32,
+     "mark": 137.80999755859375,
+     "pnl_abierto": 490.22,
      "target": null
     },
     {
@@ -2118,8 +2136,8 @@
      "entry_spot": 146.86300659179688,
      "expiry": null,
      "dte": null,
-     "mark": 145.74000549316406,
-     "pnl_abierto": -76.47,
+     "mark": 146.34500122070312,
+     "pnl_abierto": -35.27,
      "target": null
     },
     {
@@ -2136,8 +2154,8 @@
      "entry_spot": 166.50999450683594,
      "expiry": null,
      "dte": null,
-     "mark": 166.76499938964844,
-     "pnl_abierto": 15.31,
+     "mark": 167.0449981689453,
+     "pnl_abierto": 32.13,
      "target": null
     },
     {
@@ -2154,8 +2172,8 @@
      "entry_spot": 30.5,
      "expiry": null,
      "dte": null,
-     "mark": 28.55500030517578,
-     "pnl_abierto": -637.7,
+     "mark": 28.3799991607666,
+     "pnl_abierto": -695.08,
      "target": null
     },
     {
@@ -2172,8 +2190,8 @@
      "entry_spot": 164.9149932861328,
      "expiry": null,
      "dte": null,
-     "mark": 159.47999572753906,
-     "pnl_abierto": -329.56,
+     "mark": 158.9499969482422,
+     "pnl_abierto": -361.7,
      "target": null
     },
     {
@@ -2190,8 +2208,8 @@
      "entry_spot": 73.38999938964844,
      "expiry": null,
      "dte": null,
-     "mark": 76.20500183105469,
-     "pnl_abierto": 383.57,
+     "mark": 77.34500122070312,
+     "pnl_abierto": 538.9,
      "target": null
     },
     {
@@ -2208,8 +2226,8 @@
      "entry_spot": 113.25,
      "expiry": null,
      "dte": null,
-     "mark": 108.58999633789062,
-     "pnl_abierto": -411.48,
+     "mark": 108.4749984741211,
+     "pnl_abierto": -421.63,
      "target": null
     },
     {
@@ -2226,8 +2244,8 @@
      "entry_spot": 179.25,
      "expiry": null,
      "dte": null,
-     "mark": 182.27999877929688,
-     "pnl_abierto": 169.04,
+     "mark": 181.82009887695312,
+     "pnl_abierto": 143.38,
      "target": null
     },
     {
@@ -2244,8 +2262,8 @@
      "entry_spot": 412.4549865722656,
      "expiry": null,
      "dte": null,
-     "mark": 416.4400024414063,
-     "pnl_abierto": 96.62,
+     "mark": 418.3674926757813,
+     "pnl_abierto": 143.35,
      "target": null
     },
     {
@@ -2262,8 +2280,8 @@
      "entry_spot": 408.2200012207031,
      "expiry": null,
      "dte": null,
-     "mark": 385.2099914550781,
-     "pnl_abierto": -563.67,
+     "mark": 384.0700073242188,
+     "pnl_abierto": -591.59,
      "target": null
     },
     {
@@ -2280,8 +2298,8 @@
      "entry_spot": 150.14999389648438,
      "expiry": null,
      "dte": null,
-     "mark": 148.8249969482422,
-     "pnl_abierto": -88.24,
+     "mark": 149.03500366210938,
+     "pnl_abierto": -74.26,
      "target": null
     },
     {
@@ -2298,8 +2316,8 @@
      "entry_spot": 1032.739990234375,
      "expiry": null,
      "dte": null,
-     "mark": 1006.4299926757812,
-     "pnl_abierto": -254.76,
+     "mark": 1009.8200073242188,
+     "pnl_abierto": -221.93,
      "target": null
     },
     {
@@ -2316,8 +2334,8 @@
      "entry_spot": 50.18000030517578,
      "expiry": null,
      "dte": null,
-     "mark": 50.540000915527344,
-     "pnl_abierto": 71.74,
+     "mark": 50.34000015258789,
+     "pnl_abierto": 31.89,
      "target": null
     },
     {
@@ -2334,8 +2352,8 @@
      "entry_spot": 329.010009765625,
      "expiry": null,
      "dte": null,
-     "mark": 325.0400085449219,
-     "pnl_abierto": -120.67,
+     "mark": 321.42999267578125,
+     "pnl_abierto": -230.39,
      "target": null
     },
     {
@@ -2352,8 +2370,8 @@
      "entry_spot": 86.22000122070312,
      "expiry": null,
      "dte": null,
-     "mark": 86.31500244140625,
-     "pnl_abierto": 11.02,
+     "mark": 86.61090087890625,
+     "pnl_abierto": 45.34,
      "target": null
     },
     {
@@ -2370,8 +2388,8 @@
      "entry_spot": 84.68000030517578,
      "expiry": null,
      "dte": null,
-     "mark": 84.65499877929688,
-     "pnl_abierto": -2.95,
+     "mark": 84.72000122070312,
+     "pnl_abierto": 4.72,
      "target": null
     },
     {
@@ -2388,8 +2406,8 @@
      "entry_spot": 246.6100006103516,
      "expiry": null,
      "dte": null,
-     "mark": 254.6699981689453,
-     "pnl_abierto": 326.83,
+     "mark": 248.8950042724609,
+     "pnl_abierto": 92.66,
      "target": null
     },
     {
@@ -2406,8 +2424,8 @@
      "entry_spot": 11.187100410461426,
      "expiry": null,
      "dte": null,
-     "mark": 11.829899787902832,
-     "pnl_abierto": 574.59,
+     "mark": 11.80500030517578,
+     "pnl_abierto": 552.33,
      "target": null
     },
     {
@@ -2424,8 +2442,8 @@
      "entry_spot": 53.150001525878906,
      "expiry": null,
      "dte": null,
-     "mark": 52.869998931884766,
-     "pnl_abierto": -52.68,
+     "mark": 52.75,
+     "pnl_abierto": -75.26,
      "target": null
     },
     {
@@ -2442,8 +2460,8 @@
      "entry_spot": 319.9800109863281,
      "expiry": null,
      "dte": null,
-     "mark": 333.7099914550781,
-     "pnl_abierto": 429.09,
+     "mark": 334.75,
+     "pnl_abierto": 461.59,
      "target": null
     },
     {
@@ -2460,8 +2478,8 @@
      "entry_spot": 312.31500244140625,
      "expiry": null,
      "dte": null,
-     "mark": 307.29998779296875,
-     "pnl_abierto": -160.58,
+     "mark": 307.2799987792969,
+     "pnl_abierto": -161.22,
      "target": null
     },
     {
@@ -2478,8 +2496,8 @@
      "entry_spot": 124.2750015258789,
      "expiry": null,
      "dte": null,
-     "mark": 122.4499969482422,
-     "pnl_abierto": -146.85,
+     "mark": 122.95999908447266,
+     "pnl_abierto": -105.81,
      "target": null
     },
     {
@@ -2496,8 +2514,8 @@
      "entry_spot": 46.595001220703125,
      "expiry": null,
      "dte": null,
-     "mark": 46.600399017333984,
-     "pnl_abierto": 1.16,
+     "mark": 46.65499877929688,
+     "pnl_abierto": 12.88,
      "target": null
     },
     {
@@ -2514,8 +2532,8 @@
      "entry_spot": 242.6499938964844,
      "expiry": null,
      "dte": null,
-     "mark": 252.43499755859372,
-     "pnl_abierto": 403.26,
+     "mark": 253.38059997558597,
+     "pnl_abierto": 442.23,
      "target": null
     },
     {
@@ -2532,8 +2550,8 @@
      "entry_spot": 659.530029296875,
      "expiry": null,
      "dte": null,
-     "mark": 645.39501953125,
-     "pnl_abierto": -214.32,
+     "mark": 641.0900268554688,
+     "pnl_abierto": -279.59,
      "target": null
     },
     {
@@ -2550,8 +2568,8 @@
      "entry_spot": 27.864999771118164,
      "expiry": null,
      "dte": null,
-     "mark": 25.950000762939453,
-     "pnl_abierto": -687.24,
+     "mark": 25.888999938964844,
+     "pnl_abierto": -709.13,
      "target": null
     },
     {
@@ -2568,8 +2586,8 @@
      "entry_spot": 55.04999923706055,
      "expiry": null,
      "dte": null,
-     "mark": 54.40999984741211,
-     "pnl_abierto": -116.26,
+     "mark": 53.27000045776367,
+     "pnl_abierto": -323.34,
      "target": null
     },
     {
@@ -2586,8 +2604,8 @@
      "entry_spot": 52.79999923706055,
      "expiry": null,
      "dte": null,
-     "mark": 49.38999938964844,
-     "pnl_abierto": -645.83,
+     "mark": 49.310001373291016,
+     "pnl_abierto": -660.98,
      "target": null
     },
     {
@@ -2604,8 +2622,8 @@
      "entry_spot": 69.95500183105469,
      "expiry": null,
      "dte": null,
-     "mark": 69.5250015258789,
-     "pnl_abierto": -61.47,
+     "mark": 68.45880126953125,
+     "pnl_abierto": -213.88,
      "target": null
     },
     {
@@ -2622,8 +2640,8 @@
      "entry_spot": 174.63999938964844,
      "expiry": null,
      "dte": null,
-     "mark": 144.4199981689453,
-     "pnl_abierto": -1730.42,
+     "mark": 142.25,
+     "pnl_abierto": -1854.67,
      "target": null
     },
     {
@@ -2640,8 +2658,8 @@
      "entry_spot": 106.79000091552734,
      "expiry": null,
      "dte": null,
-     "mark": 101.25499725341795,
-     "pnl_abierto": -518.31,
+     "mark": 101.19249725341795,
+     "pnl_abierto": -524.16,
      "target": null
     },
     {
@@ -2658,8 +2676,8 @@
      "entry_spot": 723.8699951171875,
      "expiry": null,
      "dte": null,
-     "mark": 720.5700073242188,
-     "pnl_abierto": -45.59,
+     "mark": 718.9500122070312,
+     "pnl_abierto": -67.97,
      "target": null
     },
     {
@@ -2676,8 +2694,8 @@
      "entry_spot": 33.64500045776367,
      "expiry": null,
      "dte": null,
-     "mark": 32.86000061035156,
-     "pnl_abierto": -233.32,
+     "mark": 32.880001068115234,
+     "pnl_abierto": -227.37,
      "target": null
     },
     {
@@ -2694,8 +2712,8 @@
      "entry_spot": 156.0399932861328,
      "expiry": null,
      "dte": null,
-     "mark": 155.08999633789062,
-     "pnl_abierto": -60.88,
+     "mark": 154.79949951171875,
+     "pnl_abierto": -79.5,
      "target": null
     },
     {
@@ -2712,8 +2730,8 @@
      "entry_spot": 84.44999694824219,
      "expiry": null,
      "dte": null,
-     "mark": 83.2249984741211,
-     "pnl_abierto": -145.06,
+     "mark": 83.68000030517578,
+     "pnl_abierto": -91.18,
      "target": null
     },
     {
@@ -2730,8 +2748,8 @@
      "entry_spot": 878.0399780273438,
      "expiry": null,
      "dte": null,
-     "mark": 801.5050048828125,
-     "pnl_abierto": -871.66,
+     "mark": 798.3673706054688,
+     "pnl_abierto": -907.39,
      "target": null
     },
     {
@@ -2748,8 +2766,8 @@
      "entry_spot": 118.77999877929688,
      "expiry": null,
      "dte": null,
-     "mark": 113.61000061035156,
-     "pnl_abierto": -435.26,
+     "mark": 113.4499969482422,
+     "pnl_abierto": -448.73,
      "target": null
     },
     {
@@ -2766,8 +2784,8 @@
      "entry_spot": 15.345000267028809,
      "expiry": null,
      "dte": null,
-     "mark": 14.0,
-     "pnl_abierto": -876.51,
+     "mark": 13.96500015258789,
+     "pnl_abierto": -899.32,
      "target": null
     },
     {
@@ -2784,8 +2802,8 @@
      "entry_spot": 471.80999755859375,
      "expiry": null,
      "dte": null,
-     "mark": 468.3200073242188,
-     "pnl_abierto": -73.97,
+     "mark": 470.1000061035156,
+     "pnl_abierto": -36.24,
      "target": null
     },
     {
@@ -2802,8 +2820,8 @@
      "entry_spot": 135.23500061035156,
      "expiry": null,
      "dte": null,
-     "mark": 134.33999633789062,
-     "pnl_abierto": -66.18,
+     "mark": 134.36000061035156,
+     "pnl_abierto": -64.7,
      "target": null
     },
     {
@@ -2820,8 +2838,8 @@
      "entry_spot": 362.0899963378906,
      "expiry": null,
      "dte": null,
-     "mark": 372.4400024414063,
-     "pnl_abierto": 285.84,
+     "mark": 376.1499938964844,
+     "pnl_abierto": 388.3,
      "target": null
     },
     {
@@ -2838,8 +2856,8 @@
      "entry_spot": 22.149999618530277,
      "expiry": null,
      "dte": null,
-     "mark": 19.46999931335449,
-     "pnl_abierto": -1209.93,
+     "mark": 19.43090057373047,
+     "pnl_abierto": -1227.58,
      "target": null
     },
     {
@@ -2856,8 +2874,8 @@
      "entry_spot": 84.20999908447266,
      "expiry": null,
      "dte": null,
-     "mark": 85.61499786376953,
-     "pnl_abierto": 166.84,
+     "mark": 85.88089752197266,
+     "pnl_abierto": 198.42,
      "target": null
     },
     {
@@ -2874,8 +2892,8 @@
      "entry_spot": 24.725000381469727,
      "expiry": null,
      "dte": null,
-     "mark": 25.8799991607666,
-     "pnl_abierto": 467.14,
+     "mark": 26.07999992370605,
+     "pnl_abierto": 548.03,
      "target": null
     },
     {
@@ -2892,8 +2910,8 @@
      "entry_spot": 114.97000122070312,
      "expiry": null,
      "dte": null,
-     "mark": 119.3499984741211,
-     "pnl_abierto": 380.97,
+     "mark": 120.1750030517578,
+     "pnl_abierto": 452.73,
      "target": null
     },
     {
@@ -2910,8 +2928,8 @@
      "entry_spot": 322.8949890136719,
      "expiry": null,
      "dte": null,
-     "mark": 286.0899963378906,
-     "pnl_abierto": -1139.84,
+     "mark": 282.17999267578125,
+     "pnl_abierto": -1260.94,
      "target": null
     },
     {
@@ -2928,8 +2946,8 @@
      "entry_spot": 264.17999267578125,
      "expiry": null,
      "dte": null,
-     "mark": 264.8999938964844,
-     "pnl_abierto": 27.25,
+     "mark": 268.739990234375,
+     "pnl_abierto": 172.61,
      "target": null
     },
     {
@@ -2946,8 +2964,8 @@
      "entry_spot": 104.9800033569336,
      "expiry": null,
      "dte": null,
-     "mark": 105.6500015258789,
-     "pnl_abierto": 63.82,
+     "mark": 106.04309844970705,
+     "pnl_abierto": 101.27,
      "target": null
     },
     {
@@ -2964,8 +2982,8 @@
      "entry_spot": 282.94000244140625,
      "expiry": null,
      "dte": null,
-     "mark": 281.0599975585937,
-     "pnl_abierto": -66.45,
+     "mark": 281.5899963378906,
+     "pnl_abierto": -47.71,
      "target": null
     },
     {
@@ -2982,8 +3000,8 @@
      "entry_spot": 236.8600006103516,
      "expiry": null,
      "dte": null,
-     "mark": 238.28500366210935,
-     "pnl_abierto": 60.16,
+     "mark": 231.58999633789065,
+     "pnl_abierto": -222.49,
      "target": null
     },
     {
@@ -3000,8 +3018,8 @@
      "entry_spot": 137.1699981689453,
      "expiry": null,
      "dte": null,
-     "mark": 135.92999267578125,
-     "pnl_abierto": -90.4,
+     "mark": 135.2198944091797,
+     "pnl_abierto": -142.17,
      "target": null
     },
     {
@@ -3018,8 +3036,8 @@
      "entry_spot": 275.760009765625,
      "expiry": null,
      "dte": null,
-     "mark": 266.29998779296875,
-     "pnl_abierto": -343.05,
+     "mark": 267.875,
+     "pnl_abierto": -285.94,
      "target": null
     },
     {
@@ -3036,8 +3054,8 @@
      "entry_spot": 331.1600036621094,
      "expiry": null,
      "dte": null,
-     "mark": 313.1600036621094,
-     "pnl_abierto": -543.54,
+     "mark": 311.7799987792969,
+     "pnl_abierto": -585.22,
      "target": null
     },
     {
@@ -3054,8 +3072,8 @@
      "entry_spot": 34.744998931884766,
      "expiry": null,
      "dte": null,
-     "mark": 34.779998779296875,
-     "pnl_abierto": 10.07,
+     "mark": 34.939998626708984,
+     "pnl_abierto": 56.12,
      "target": null
     },
     {
@@ -3072,8 +3090,8 @@
      "entry_spot": 20.604999542236328,
      "expiry": null,
      "dte": null,
-     "mark": 19.20499992370605,
-     "pnl_abierto": -679.45,
+     "mark": 19.165000915527344,
+     "pnl_abierto": -698.86,
      "target": null
     },
     {
@@ -3090,8 +3108,8 @@
      "entry_spot": 24.815000534057617,
      "expiry": null,
      "dte": null,
-     "mark": 25.395000457763672,
-     "pnl_abierto": 233.73,
+     "mark": 25.46999931335449,
+     "pnl_abierto": 263.95,
      "target": null
     },
     {
@@ -3108,8 +3126,8 @@
      "entry_spot": 25.114999771118164,
      "expiry": null,
      "dte": null,
-     "mark": 25.030000686645508,
-     "pnl_abierto": -33.84,
+     "mark": 25.15060043334961,
+     "pnl_abierto": 14.18,
      "target": null
     },
     {
@@ -3126,8 +3144,8 @@
      "entry_spot": 89.98999786376953,
      "expiry": null,
      "dte": null,
-     "mark": 92.05999755859376,
-     "pnl_abierto": 230.03,
+     "mark": 92.29000091552734,
+     "pnl_abierto": 255.58,
      "target": null
     },
     {
@@ -3144,8 +3162,8 @@
      "entry_spot": 94.50499725341795,
      "expiry": null,
      "dte": null,
-     "mark": 96.2300033569336,
-     "pnl_abierto": 182.53,
+     "mark": 96.3499984741211,
+     "pnl_abierto": 195.23,
      "target": null
     },
     {
@@ -3162,8 +3180,8 @@
      "entry_spot": 109.76000213623048,
      "expiry": null,
      "dte": null,
-     "mark": 109.13999938964844,
-     "pnl_abierto": -56.49,
+     "mark": 109.5999984741211,
+     "pnl_abierto": -14.58,
      "target": null
     },
     {
@@ -3180,8 +3198,8 @@
      "entry_spot": 80.51499938964844,
      "expiry": null,
      "dte": null,
-     "mark": 76.27999877929688,
-     "pnl_abierto": -525.99,
+     "mark": 76.56999969482422,
+     "pnl_abierto": -489.97,
      "target": null
     },
     {
@@ -3198,8 +3216,8 @@
      "entry_spot": 1389.5799560546875,
      "expiry": null,
      "dte": null,
-     "mark": 1439.4014892578125,
-     "pnl_abierto": 358.54,
+     "mark": 1436.656005859375,
+     "pnl_abierto": 338.78,
      "target": null
     },
     {
@@ -3216,8 +3234,8 @@
      "entry_spot": 71.28500366210938,
      "expiry": null,
      "dte": null,
-     "mark": 72.63999938964844,
-     "pnl_abierto": 190.08,
+     "mark": 72.73999786376953,
+     "pnl_abierto": 204.11,
      "target": null
     },
     {
@@ -3234,8 +3252,8 @@
      "entry_spot": 186.41000366210935,
      "expiry": null,
      "dte": null,
-     "mark": 190.6300048828125,
-     "pnl_abierto": 226.38,
+     "mark": 187.72000122070312,
+     "pnl_abierto": 70.28,
      "target": null
     },
     {
@@ -3252,8 +3270,8 @@
      "entry_spot": 98.55999755859376,
      "expiry": null,
      "dte": null,
-     "mark": 96.62999725341795,
-     "pnl_abierto": -195.82,
+     "mark": 97.3427963256836,
+     "pnl_abierto": -123.5,
      "target": null
     },
     {
@@ -3270,8 +3288,8 @@
      "entry_spot": 44.400001525878906,
      "expiry": null,
      "dte": null,
-     "mark": 44.959999084472656,
-     "pnl_abierto": 126.13,
+     "mark": 44.40999984741211,
+     "pnl_abierto": 2.25,
      "target": null
     },
     {
@@ -3288,8 +3306,8 @@
      "entry_spot": 37.13999938964844,
      "expiry": null,
      "dte": null,
-     "mark": 36.650001525878906,
-     "pnl_abierto": -131.93,
+     "mark": 36.88999938964844,
+     "pnl_abierto": -67.31,
      "target": null
     },
     {
@@ -3306,8 +3324,8 @@
      "entry_spot": 58.54999923706055,
      "expiry": null,
      "dte": null,
-     "mark": 53.650001525878906,
-     "pnl_abierto": -836.89,
+     "mark": 53.36000061035156,
+     "pnl_abierto": -886.42,
      "target": null
     },
     {
@@ -3324,8 +3342,8 @@
      "entry_spot": 412.3800048828125,
      "expiry": null,
      "dte": null,
-     "mark": 426.5499877929688,
-     "pnl_abierto": 343.61,
+     "mark": 429.4249877929688,
+     "pnl_abierto": 413.33,
      "target": null
     },
     {
@@ -3342,8 +3360,8 @@
      "entry_spot": 1051.0849609375,
      "expiry": null,
      "dte": null,
-     "mark": 1080.56005859375,
-     "pnl_abierto": 280.43,
+     "mark": 1083.844970703125,
+     "pnl_abierto": 311.68,
      "target": null
     },
     {
@@ -3360,8 +3378,8 @@
      "entry_spot": 484.3049926757813,
      "expiry": null,
      "dte": null,
-     "mark": 499.2550048828125,
-     "pnl_abierto": 308.69,
+     "mark": 500.25,
+     "pnl_abierto": 329.23,
      "target": null
     },
     {
@@ -3378,8 +3396,8 @@
      "entry_spot": 65.17500305175781,
      "expiry": null,
      "dte": null,
-     "mark": 65.95500183105469,
-     "pnl_abierto": 119.68,
+     "mark": 66.18499755859375,
+     "pnl_abierto": 154.97,
      "target": null
     },
     {
@@ -3396,8 +3414,8 @@
      "entry_spot": 94.5250015258789,
      "expiry": null,
      "dte": null,
-     "mark": 93.24500274658205,
-     "pnl_abierto": -135.41,
+     "mark": 94.22000122070312,
+     "pnl_abierto": -32.27,
      "target": null
     },
     {
@@ -3414,8 +3432,8 @@
      "entry_spot": 98.1050033569336,
      "expiry": null,
      "dte": null,
-     "mark": 99.13500213623048,
-     "pnl_abierto": 104.99,
+     "mark": 98.98999786376952,
+     "pnl_abierto": 90.21,
      "target": null
     },
     {
@@ -3432,8 +3450,8 @@
      "entry_spot": 32.96500015258789,
      "expiry": null,
      "dte": null,
-     "mark": 32.72999954223633,
-     "pnl_abierto": -71.29,
+     "mark": 33.31999969482422,
+     "pnl_abierto": 107.69,
      "target": null
     },
     {
@@ -3450,8 +3468,8 @@
      "entry_spot": 20.399999618530277,
      "expiry": null,
      "dte": null,
-     "mark": 20.459999084472656,
-     "pnl_abierto": 29.41,
+     "mark": 20.290000915527344,
+     "pnl_abierto": -53.92,
      "target": null
     },
     {
@@ -3468,8 +3486,8 @@
      "entry_spot": 139.61000061035156,
      "expiry": null,
      "dte": null,
-     "mark": 142.14500427246094,
-     "pnl_abierto": 181.58,
+     "mark": 143.61000061035156,
+     "pnl_abierto": 286.51,
      "target": null
     },
     {
@@ -3486,8 +3504,8 @@
      "entry_spot": 182.2252960205078,
      "expiry": null,
      "dte": null,
-     "mark": 167.1199951171875,
-     "pnl_abierto": -828.94,
+     "mark": 166.78500366210938,
+     "pnl_abierto": -847.32,
      "target": null
     },
     {
@@ -3504,8 +3522,8 @@
      "entry_spot": 499.0549926757813,
      "expiry": null,
      "dte": null,
-     "mark": 472.6099853515625,
-     "pnl_abierto": -529.9,
+     "mark": 468.6535949707031,
+     "pnl_abierto": -609.18,
      "target": null
     },
     {
@@ -3522,8 +3540,8 @@
      "entry_spot": 215.69500732421875,
      "expiry": null,
      "dte": null,
-     "mark": 203.38999938964844,
-     "pnl_abierto": -570.48,
+     "mark": 202.8251037597656,
+     "pnl_abierto": -596.67,
      "target": null
     },
     {
@@ -3540,8 +3558,8 @@
      "entry_spot": 1682.375,
      "expiry": null,
      "dte": null,
-     "mark": 1713.8399658203125,
-     "pnl_abierto": 187.03,
+     "mark": 1717.2850341796875,
+     "pnl_abierto": 207.5,
      "target": null
     },
     {
@@ -3558,8 +3576,8 @@
      "entry_spot": 44.64500045776367,
      "expiry": null,
      "dte": null,
-     "mark": 44.459999084472656,
-     "pnl_abierto": -41.44,
+     "mark": 44.52999877929688,
+     "pnl_abierto": -25.76,
      "target": null
     },
     {
@@ -3576,8 +3594,8 @@
      "entry_spot": 92.25499725341795,
      "expiry": null,
      "dte": null,
-     "mark": 86.74500274658203,
-     "pnl_abierto": -597.26,
+     "mark": 85.87999725341797,
+     "pnl_abierto": -691.02,
      "target": null
     },
     {
@@ -3594,8 +3612,8 @@
      "entry_spot": 172.25,
      "expiry": null,
      "dte": null,
-     "mark": 167.03500366210938,
-     "pnl_abierto": -302.76,
+     "mark": 167.55999755859375,
+     "pnl_abierto": -272.28,
      "target": null
     },
     {
@@ -3612,8 +3630,8 @@
      "entry_spot": 155.13499450683594,
      "expiry": null,
      "dte": null,
-     "mark": 130.3800048828125,
-     "pnl_abierto": -1595.71,
+     "mark": 131.27000427246094,
+     "pnl_abierto": -1538.34,
      "target": null
     },
     {
@@ -3630,8 +3648,8 @@
      "entry_spot": 5574.2001953125,
      "expiry": null,
      "dte": null,
-     "mark": 5490.09521484375,
-     "pnl_abierto": -150.88,
+     "mark": 5530.06005859375,
+     "pnl_abierto": -79.19,
      "target": null
     },
     {
@@ -3648,8 +3666,8 @@
      "entry_spot": 64.00749969482422,
      "expiry": null,
      "dte": null,
-     "mark": 64.04000091552734,
-     "pnl_abierto": 5.08,
+     "mark": 63.59999847412109,
+     "pnl_abierto": -63.66,
      "target": null
     },
     {
@@ -3666,8 +3684,8 @@
      "entry_spot": 114.25,
      "expiry": null,
      "dte": null,
-     "mark": 96.86000061035156,
-     "pnl_abierto": -1522.1,
+     "mark": 94.85350036621094,
+     "pnl_abierto": -1697.72,
      "target": null
     },
     {
@@ -3684,8 +3702,8 @@
      "entry_spot": 90.8499984741211,
      "expiry": null,
      "dte": null,
-     "mark": 91.76499938964844,
-     "pnl_abierto": 100.72,
+     "mark": 91.11000061035156,
+     "pnl_abierto": 28.62,
      "target": null
     },
     {
@@ -3702,8 +3720,8 @@
      "entry_spot": 137.8699951171875,
      "expiry": null,
      "dte": null,
-     "mark": 136.71499633789062,
-     "pnl_abierto": -83.77,
+     "mark": 136.9499969482422,
+     "pnl_abierto": -66.73,
      "target": null
     },
     {
@@ -3720,8 +3738,8 @@
      "entry_spot": 28.18000030517578,
      "expiry": null,
      "dte": null,
-     "mark": 28.910999298095703,
-     "pnl_abierto": 259.4,
+     "mark": 29.19860076904297,
+     "pnl_abierto": 361.46,
      "target": null
     },
     {
@@ -3738,8 +3756,8 @@
      "entry_spot": 107.91999816894533,
      "expiry": null,
      "dte": null,
-     "mark": 107.6449966430664,
-     "pnl_abierto": -25.48,
+     "mark": 107.8000030517578,
+     "pnl_abierto": -11.12,
      "target": null
     },
     {
@@ -3756,8 +3774,8 @@
      "entry_spot": 227.58999633789065,
      "expiry": null,
      "dte": null,
-     "mark": 229.3999938964844,
-     "pnl_abierto": 79.53,
+     "mark": 229.5,
+     "pnl_abierto": 83.92,
      "target": null
     },
     {
@@ -3774,8 +3792,8 @@
      "entry_spot": 125.7699966430664,
      "expiry": null,
      "dte": null,
-     "mark": 127.16999816894533,
-     "pnl_abierto": 111.31,
+     "mark": 127.16000366210938,
+     "pnl_abierto": 110.52,
      "target": null
     },
     {
@@ -3792,8 +3810,8 @@
      "entry_spot": 226.2378845214844,
      "expiry": null,
      "dte": null,
-     "mark": 209.88999938964844,
-     "pnl_abierto": -722.6,
+     "mark": 209.63499450683597,
+     "pnl_abierto": -733.87,
      "target": null
     },
     {
@@ -3810,8 +3828,8 @@
      "entry_spot": 103.9800033569336,
      "expiry": null,
      "dte": null,
-     "mark": 102.6500015258789,
-     "pnl_abierto": -127.91,
+     "mark": 102.6050033569336,
+     "pnl_abierto": -132.24,
      "target": null
     },
     {
@@ -3828,8 +3846,8 @@
      "entry_spot": 140.67999267578125,
      "expiry": null,
      "dte": null,
-     "mark": 136.0399932861328,
-     "pnl_abierto": -329.83,
+     "mark": 137.94000244140625,
+     "pnl_abierto": -194.77,
      "target": null
     },
     {
@@ -3846,8 +3864,8 @@
      "entry_spot": 34.685001373291016,
      "expiry": null,
      "dte": null,
-     "mark": 35.34000015258789,
-     "pnl_abierto": 188.84,
+     "mark": 35.314998626708984,
+     "pnl_abierto": 181.63,
      "target": null
     },
     {
@@ -3864,8 +3882,8 @@
      "entry_spot": 119.66999816894533,
      "expiry": null,
      "dte": null,
-     "mark": 117.625,
-     "pnl_abierto": -170.89,
+     "mark": 117.62000274658205,
+     "pnl_abierto": -171.3,
      "target": null
     },
     {
@@ -3882,8 +3900,8 @@
      "entry_spot": 246.2400054931641,
      "expiry": null,
      "dte": null,
-     "mark": 247.3074951171875,
-     "pnl_abierto": 43.35,
+     "mark": 246.3300018310547,
+     "pnl_abierto": 3.65,
      "target": null
     },
     {
@@ -3900,8 +3918,8 @@
      "entry_spot": 57.5,
      "expiry": null,
      "dte": null,
-     "mark": 58.42499923706055,
-     "pnl_abierto": 160.87,
+     "mark": 58.744998931884766,
+     "pnl_abierto": 216.52,
      "target": null
     },
     {
@@ -3918,8 +3936,8 @@
      "entry_spot": 159.8300018310547,
      "expiry": null,
      "dte": null,
-     "mark": 156.74000549316406,
-     "pnl_abierto": -193.33,
+     "mark": 156.4199981689453,
+     "pnl_abierto": -213.35,
      "target": null
     },
     {
@@ -3936,8 +3954,8 @@
      "entry_spot": 27.44499969482422,
      "expiry": null,
      "dte": null,
-     "mark": 26.075000762939453,
-     "pnl_abierto": -499.18,
+     "mark": 26.024999618530277,
+     "pnl_abierto": -517.4,
      "target": null
     },
     {
@@ -3954,8 +3972,8 @@
      "entry_spot": 162.17999267578125,
      "expiry": null,
      "dte": null,
-     "mark": 159.58999633789062,
-     "pnl_abierto": -159.7,
+     "mark": 158.85000610351562,
+     "pnl_abierto": -205.33,
      "target": null
     },
     {
@@ -3972,8 +3990,8 @@
      "entry_spot": 387.7998962402344,
      "expiry": null,
      "dte": null,
-     "mark": 387.25,
-     "pnl_abierto": -14.18,
+     "mark": 386.8999938964844,
+     "pnl_abierto": -23.21,
      "target": null
     },
     {
@@ -3990,8 +4008,8 @@
      "entry_spot": 234.19500732421875,
      "expiry": null,
      "dte": null,
-     "mark": 239.375,
-     "pnl_abierto": 221.18,
+     "mark": 239.19000244140625,
+     "pnl_abierto": 213.28,
      "target": null
     },
     {
@@ -4008,8 +4026,8 @@
      "entry_spot": 37.5099983215332,
      "expiry": null,
      "dte": null,
-     "mark": 37.59999847412109,
-     "pnl_abierto": 23.99,
+     "mark": 37.5,
+     "pnl_abierto": -2.67,
      "target": null
     },
     {
@@ -4026,8 +4044,8 @@
      "entry_spot": 225.7207946777344,
      "expiry": null,
      "dte": null,
-     "mark": 196.1649932861328,
-     "pnl_abierto": -1309.4,
+     "mark": 197.1750030517578,
+     "pnl_abierto": -1264.65,
      "target": null
     },
     {
@@ -4044,8 +4062,8 @@
      "entry_spot": 91.72000122070312,
      "expiry": null,
      "dte": null,
-     "mark": 91.99009704589844,
-     "pnl_abierto": 29.45,
+     "mark": 92.31999969482422,
+     "pnl_abierto": 65.42,
      "target": null
     },
     {
@@ -4062,8 +4080,8 @@
      "entry_spot": 7.629899978637695,
      "expiry": null,
      "dte": null,
-     "mark": 6.490900039672852,
-     "pnl_abierto": -1492.81,
+     "mark": 6.414999961853027,
+     "pnl_abierto": -1592.29,
      "target": null
     },
     {
@@ -4080,8 +4098,8 @@
      "entry_spot": 47.6349983215332,
      "expiry": null,
      "dte": null,
-     "mark": 47.51499938964844,
-     "pnl_abierto": -25.19,
+     "mark": 47.84999847412109,
+     "pnl_abierto": 45.13,
      "target": null
     },
     {
@@ -4098,8 +4116,8 @@
      "entry_spot": 360.9549865722656,
      "expiry": null,
      "dte": null,
-     "mark": 355.42999267578125,
-     "pnl_abierto": -153.07,
+     "mark": 354.7300109863281,
+     "pnl_abierto": -172.46,
      "target": null
     },
     {
@@ -4116,8 +4134,8 @@
      "entry_spot": 790.4199829101562,
      "expiry": null,
      "dte": null,
-     "mark": 89.06500244140625,
-     "pnl_abierto": -8873.19,
+     "mark": 86.98500061035156,
+     "pnl_abierto": -8899.51,
      "target": null
     },
     {
@@ -4134,8 +4152,8 @@
      "entry_spot": 434.6549987792969,
      "expiry": null,
      "dte": null,
-     "mark": 411.6650085449219,
-     "pnl_abierto": -528.93,
+     "mark": 406.7799987792969,
+     "pnl_abierto": -641.31,
      "target": null
     },
     {
@@ -4152,8 +4170,8 @@
      "entry_spot": 456.6449890136719,
      "expiry": null,
      "dte": null,
-     "mark": 476.3200073242188,
-     "pnl_abierto": 430.86,
+     "mark": 475.760009765625,
+     "pnl_abierto": 418.6,
      "target": null
     },
     {
@@ -4170,8 +4188,8 @@
      "entry_spot": 166.7100067138672,
      "expiry": null,
      "dte": null,
-     "mark": 161.17990112304688,
-     "pnl_abierto": -331.72,
+     "mark": 160.78500366210938,
+     "pnl_abierto": -355.41,
      "target": null
     },
     {
@@ -4188,8 +4206,8 @@
      "entry_spot": 110.20999908447266,
      "expiry": null,
      "dte": null,
-     "mark": 108.48500061035156,
-     "pnl_abierto": -156.52,
+     "mark": 107.86000061035156,
+     "pnl_abierto": -213.23,
      "target": null
     },
     {
@@ -4206,8 +4224,8 @@
      "entry_spot": 82.45999908447266,
      "expiry": null,
      "dte": null,
-     "mark": 78.71499633789062,
-     "pnl_abierto": -454.16,
+     "mark": 77.10009765625,
+     "pnl_abierto": -650.0,
      "target": null
     },
     {
@@ -4224,8 +4242,8 @@
      "entry_spot": 69.0,
      "expiry": null,
      "dte": null,
-     "mark": 66.16500091552734,
-     "pnl_abierto": -410.87,
+     "mark": 66.26000213623047,
+     "pnl_abierto": -397.1,
      "target": null
     },
     {
@@ -4242,8 +4260,8 @@
      "entry_spot": 314.1300048828125,
      "expiry": null,
      "dte": null,
-     "mark": 311.2099914550781,
-     "pnl_abierto": -92.96,
+     "mark": 311.69500732421875,
+     "pnl_abierto": -77.52,
      "target": null
     },
     {
@@ -4260,8 +4278,8 @@
      "entry_spot": 203.96499633789065,
      "expiry": null,
      "dte": null,
-     "mark": 212.75,
-     "pnl_abierto": 430.71,
+     "mark": 211.13999938964844,
+     "pnl_abierto": 351.78,
      "target": null
     },
     {
@@ -4278,8 +4296,8 @@
      "entry_spot": 212.0249938964844,
      "expiry": null,
      "dte": null,
-     "mark": 223.47999572753903,
-     "pnl_abierto": 540.27,
+     "mark": 219.9250030517578,
+     "pnl_abierto": 372.6,
      "target": null
     },
     {
@@ -4296,8 +4314,8 @@
      "entry_spot": 48.45000076293945,
      "expiry": null,
      "dte": null,
-     "mark": 45.470001220703125,
-     "pnl_abierto": -615.07,
+     "mark": 45.310001373291016,
+     "pnl_abierto": -648.09,
      "target": null
     },
     {
@@ -4314,8 +4332,8 @@
      "entry_spot": 136.5,
      "expiry": null,
      "dte": null,
-     "mark": 137.6699981689453,
-     "pnl_abierto": 85.71,
+     "mark": 138.5850067138672,
+     "pnl_abierto": 152.75,
      "target": null
     },
     {
@@ -4332,8 +4350,8 @@
      "entry_spot": 677.135009765625,
      "expiry": null,
      "dte": null,
-     "mark": 709.3350219726562,
-     "pnl_abierto": 475.53,
+     "mark": 714.8099975585938,
+     "pnl_abierto": 556.39,
      "target": null
     },
     {
@@ -4350,8 +4368,8 @@
      "entry_spot": 125.91999816894533,
      "expiry": null,
      "dte": null,
-     "mark": 124.66000366210938,
-     "pnl_abierto": -100.06,
+     "mark": 124.29499816894533,
+     "pnl_abierto": -129.05,
      "target": null
     },
     {
@@ -4368,8 +4386,8 @@
      "entry_spot": 104.4749984741211,
      "expiry": null,
      "dte": null,
-     "mark": 101.37999725341795,
-     "pnl_abierto": -296.24,
+     "mark": 101.68000030517578,
+     "pnl_abierto": -267.53,
      "target": null
     },
     {
@@ -4386,8 +4404,8 @@
      "entry_spot": 35.60499954223633,
      "expiry": null,
      "dte": null,
-     "mark": 35.1349983215332,
-     "pnl_abierto": -132.0,
+     "mark": 35.65999984741211,
+     "pnl_abierto": 15.45,
      "target": null
     },
     {
@@ -4404,8 +4422,8 @@
      "entry_spot": 366.6000061035156,
      "expiry": null,
      "dte": null,
-     "mark": 358.45001220703125,
-     "pnl_abierto": -222.31,
+     "mark": 357.96051025390625,
+     "pnl_abierto": -235.67,
      "target": null
     },
     {
@@ -4422,8 +4440,8 @@
      "entry_spot": 61.55500030517578,
      "expiry": null,
      "dte": null,
-     "mark": 63.45100021362305,
-     "pnl_abierto": 308.02,
+     "mark": 64.30000305175781,
+     "pnl_abierto": 445.94,
      "target": null
     },
     {
@@ -4440,8 +4458,8 @@
      "entry_spot": 406.7000122070313,
      "expiry": null,
      "dte": null,
-     "mark": 404.2749938964844,
-     "pnl_abierto": -59.63,
+     "mark": 401.8399963378906,
+     "pnl_abierto": -119.5,
      "target": null
     },
     {
@@ -4458,8 +4476,8 @@
      "entry_spot": 192.38999938964844,
      "expiry": null,
      "dte": null,
-     "mark": 188.9499969482422,
-     "pnl_abierto": -178.8,
+     "mark": 185.8300018310547,
+     "pnl_abierto": -340.97,
      "target": null
     },
     {
@@ -4476,8 +4494,8 @@
      "entry_spot": 273.7099914550781,
      "expiry": null,
      "dte": null,
-     "mark": 277.1449890136719,
-     "pnl_abierto": 125.5,
+     "mark": 277.20001220703125,
+     "pnl_abierto": 127.51,
      "target": null
     },
     {
@@ -4494,8 +4512,8 @@
      "entry_spot": 82.76000213623047,
      "expiry": null,
      "dte": null,
-     "mark": 81.11000061035156,
-     "pnl_abierto": -199.37,
+     "mark": 80.7699966430664,
+     "pnl_abierto": -240.45,
      "target": null
     },
     {
@@ -4512,8 +4530,8 @@
      "entry_spot": 410.8800048828125,
      "expiry": null,
      "dte": null,
-     "mark": 430.1300048828125,
-     "pnl_abierto": 468.51,
+     "mark": 430.6400146484375,
+     "pnl_abierto": 480.92,
      "target": null
     },
     {
@@ -4530,8 +4548,8 @@
      "entry_spot": 111.76000213623048,
      "expiry": null,
      "dte": null,
-     "mark": 101.9800033569336,
-     "pnl_abierto": -875.09,
+     "mark": 100.91000366210938,
+     "pnl_abierto": -970.83,
      "target": null
     },
     {
@@ -4548,8 +4566,8 @@
      "entry_spot": 65.44499969482422,
      "expiry": null,
      "dte": null,
-     "mark": 62.77999877929688,
-     "pnl_abierto": -407.21,
+     "mark": 62.5,
+     "pnl_abierto": -450.0,
      "target": null
     },
     {
@@ -4566,8 +4584,8 @@
      "entry_spot": 178.00999450683594,
      "expiry": null,
      "dte": null,
-     "mark": 177.26499938964844,
-     "pnl_abierto": -41.85,
+     "mark": 177.09500122070312,
+     "pnl_abierto": -51.4,
      "target": null
     },
     {
@@ -4584,8 +4602,8 @@
      "entry_spot": 622.2949829101562,
      "expiry": null,
      "dte": null,
-     "mark": 665.5399780273438,
-     "pnl_abierto": 694.93,
+     "mark": 671.7999877929688,
+     "pnl_abierto": 795.52,
      "target": null
     },
     {
@@ -4602,8 +4620,26 @@
      "entry_spot": 58.54999923706055,
      "expiry": null,
      "dte": null,
-     "mark": 56.125,
-     "pnl_abierto": -414.18,
+     "mark": 55.994998931884766,
+     "pnl_abierto": -436.38,
+     "target": null
+    },
+    {
+     "symbol": "VMC",
+     "ticker": "VMC",
+     "strategy": "StochRSI",
+     "side": "call",
+     "k_long": null,
+     "k_short": null,
+     "estructura": null,
+     "shares": 35.774335647944206,
+     "debit": 279.5299987792969,
+     "entry_date": "2026-12-08T09:30:00-05:00",
+     "entry_spot": 279.5299987792969,
+     "expiry": null,
+     "dte": null,
+     "mark": 279.5299987792969,
+     "pnl_abierto": 0.0,
      "target": null
     },
     {
@@ -4620,8 +4656,8 @@
      "entry_spot": 199.13999938964844,
      "expiry": null,
      "dte": null,
-     "mark": 205.85499572753903,
-     "pnl_abierto": 337.2,
+     "mark": 208.1999969482422,
+     "pnl_abierto": 454.96,
      "target": null
     },
     {
@@ -4638,8 +4674,8 @@
      "entry_spot": 173.88999938964844,
      "expiry": null,
      "dte": null,
-     "mark": 172.69000244140625,
-     "pnl_abierto": -69.01,
+     "mark": 170.97000122070312,
+     "pnl_abierto": -167.92,
      "target": null
     },
     {
@@ -4656,8 +4692,8 @@
      "entry_spot": 124.93000030517578,
      "expiry": null,
      "dte": null,
-     "mark": 128.375,
-     "pnl_abierto": 275.75,
+     "mark": 127.62000274658205,
+     "pnl_abierto": 215.32,
      "target": null
     },
     {
@@ -4674,8 +4710,8 @@
      "entry_spot": 19.854999542236328,
      "expiry": null,
      "dte": null,
-     "mark": 20.375,
-     "pnl_abierto": 261.9,
+     "mark": 20.559999465942383,
+     "pnl_abierto": 355.07,
      "target": null
     },
     {
@@ -4692,8 +4728,8 @@
      "entry_spot": 68.17250061035156,
      "expiry": null,
      "dte": null,
-     "mark": 71.5199966430664,
-     "pnl_abierto": 491.03,
+     "mark": 70.7249984741211,
+     "pnl_abierto": 374.42,
      "target": null
     },
     {
@@ -4710,8 +4746,8 @@
      "entry_spot": 185.30999755859372,
      "expiry": null,
      "dte": null,
-     "mark": 175.32000732421875,
-     "pnl_abierto": -539.1,
+     "mark": 174.08999633789062,
+     "pnl_abierto": -605.47,
      "target": null
     },
     {
@@ -4728,8 +4764,8 @@
      "entry_spot": 82.98500061035156,
      "expiry": null,
      "dte": null,
-     "mark": 79.41829681396484,
-     "pnl_abierto": -429.8,
+     "mark": 79.38999938964844,
+     "pnl_abierto": -433.21,
      "target": null
     },
     {
@@ -4746,8 +4782,8 @@
      "entry_spot": 76.86000061035156,
      "expiry": null,
      "dte": null,
-     "mark": 76.9800033569336,
-     "pnl_abierto": 15.61,
+     "mark": 77.25499725341797,
+     "pnl_abierto": 51.39,
      "target": null
     },
     {
@@ -4764,7 +4800,7 @@
      "entry_spot": 250.6100006103516,
      "expiry": null,
      "dte": null,
-     "mark": 188.7299041748047,
+     "mark": 188.72999572753903,
      "pnl_abierto": -2469.18,
      "target": null
     },
@@ -4782,8 +4818,8 @@
      "entry_spot": 405.7550048828125,
      "expiry": null,
      "dte": null,
-     "mark": 375.25,
-     "pnl_abierto": -751.81,
+     "mark": 373.2000122070313,
+     "pnl_abierto": -802.33,
      "target": null
     },
     {
@@ -4800,8 +4836,8 @@
      "entry_spot": 80.5,
      "expiry": null,
      "dte": null,
-     "mark": 82.93000030517578,
-     "pnl_abierto": 301.86,
+     "mark": 83.90499877929688,
+     "pnl_abierto": 422.98,
      "target": null
     },
     {
@@ -4818,8 +4854,8 @@
      "entry_spot": 162.1199951171875,
      "expiry": null,
      "dte": null,
-     "mark": 162.4949951171875,
-     "pnl_abierto": 23.13,
+     "mark": 162.5050048828125,
+     "pnl_abierto": 23.75,
      "target": null
     },
     {
@@ -4836,8 +4872,8 @@
      "entry_spot": 80.0999984741211,
      "expiry": null,
      "dte": null,
-     "mark": 78.8499984741211,
-     "pnl_abierto": -156.05,
+     "mark": 78.37000274658203,
+     "pnl_abierto": -215.98,
      "target": null
     },
     {
@@ -4854,8 +4890,8 @@
      "entry_spot": 106.91999816894533,
      "expiry": null,
      "dte": null,
-     "mark": 108.36499786376952,
-     "pnl_abierto": 135.15,
+     "mark": 108.58499908447266,
+     "pnl_abierto": 155.72,
      "target": null
     },
     {
@@ -4872,8 +4908,8 @@
      "entry_spot": 312.31500244140625,
      "expiry": null,
      "dte": null,
-     "mark": 326.989990234375,
-     "pnl_abierto": 469.88,
+     "mark": 324.0350036621094,
+     "pnl_abierto": 375.26,
      "target": null
     }
    ],
