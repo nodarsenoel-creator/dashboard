@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:42:06",
+ "updated": "2026-12-08T14:38:32",
  "creado": "2026-10-22",
  "libros": {
   "principal": {
@@ -552,7 +552,7 @@
     "expiry": "2027-04-16",
     "target": 188.5,
     "note": "esc\u00e1ner: alcista spread, delta 0.62, IV/HV 1.12 \u00b7 se\u00f1al del 2026-11-09",
-    "dte": 130,
+    "dte": 129,
     "mark": 6.199999999999999,
     "pnl_abierto": -0.0
    }
@@ -708,30 +708,11 @@
    "key": "rsi20",
    "titulo": "Libro RSI20 (papel) \u2014 sustituye a Mag-7",
    "archivado": false,
-   "cash": 454.8,
-   "equity": 1657.3,
-   "pnl_realizado": 174.8,
-   "last_bar_date": "2026-12-04",
-   "abiertas": [
-    {
-     "symbol": "CAT",
-     "ticker": "CAT",
-     "strategy": "RSI20",
-     "side": "call",
-     "k_long": 560.0,
-     "k_short": 580.0,
-     "estructura": null,
-     "shares": null,
-     "debit": 7.200000000000003,
-     "entry_date": "2026-11-05",
-     "entry_spot": 553.6400146484375,
-     "expiry": "2027-02-19",
-     "dte": 74,
-     "mark": 11.699999999999996,
-     "pnl_abierto": 450.0,
-     "target": 13.600000000000001
-    }
-   ],
+   "cash": 1622.2,
+   "equity": 1622.2,
+   "pnl_realizado": 622.2,
+   "last_bar_date": "2026-12-07",
+   "abiertas": [],
    "cerrados": [
     {
      "symbol": "RDDT",
@@ -756,6 +737,18 @@
      "exit_date": "2026-11-23",
      "motivo": "meta_50pct",
      "pnl": 167.4
+    },
+    {
+     "symbol": "CAT",
+     "ticker": "CAT",
+     "side": "call",
+     "k_long": "560.0",
+     "k_short": "580.0",
+     "estructura": null,
+     "entry_date": "2026-11-05",
+     "exit_date": "2026-12-07",
+     "motivo": "salida_30d",
+     "pnl": 447.4
     }
    ]
   },
@@ -764,9 +757,9 @@
    "titulo": "Libro PISO rebote multi-acci\u00f3n (papel)",
    "archivado": false,
    "cash": 9546.6,
-   "equity": 10089.1,
+   "equity": 10014.1,
    "pnl_realizado": 356.6,
-   "last_bar_date": "2026-12-04",
+   "last_bar_date": "2026-12-07",
    "abiertas": [
     {
      "symbol": "ADM",
@@ -781,9 +774,9 @@
      "entry_date": "2026-11-18",
      "entry_spot": 67.77999877929688,
      "expiry": "2026-12-18",
-     "dte": 11,
-     "mark": 0.55,
-     "pnl_abierto": -130.0,
+     "dte": 10,
+     "mark": 0.45000000000000007,
+     "pnl_abierto": -140.0,
      "target": 3.425
     },
     {
@@ -799,9 +792,9 @@
      "entry_date": "2026-12-01",
      "entry_spot": 199.72000122070312,
      "expiry": "2026-12-18",
-     "dte": 11,
-     "mark": 1.175,
-     "pnl_abierto": -265.0,
+     "dte": 10,
+     "mark": 1.0,
+     "pnl_abierto": -282.5,
      "target": 6.9125
     },
     {
@@ -817,9 +810,9 @@
      "entry_date": "2026-12-04",
      "entry_spot": 91.31999969482422,
      "expiry": "2026-12-24",
-     "dte": 17,
-     "mark": 3.5,
-     "pnl_abierto": 107.5,
+     "dte": 16,
+     "mark": 4.0,
+     "pnl_abierto": 157.5,
      "target": 3.7125
     }
    ],
@@ -941,7 +934,7 @@
    "cash": 9819.56,
    "equity": 9819.56,
    "pnl_realizado": -180.43,
-   "last_bar_date": "2026-12-04",
+   "last_bar_date": "2026-12-07",
    "abiertas": [],
    "cerrados": []
   },
@@ -952,7 +945,7 @@
    "cash": 9969.9,
    "equity": 9969.9,
    "pnl_realizado": 0.0,
-   "last_bar_date": "2026-12-04",
+   "last_bar_date": "2026-12-07",
    "abiertas": [],
    "cerrados": []
   },
@@ -993,7 +986,7 @@
    "cash": 3978.3,
    "equity": 3978.3,
    "pnl_realizado": -1021.7,
-   "last_bar_date": "2026-12-04",
+   "last_bar_date": "2026-12-07",
    "abiertas": [],
    "cerrados": [
     {
@@ -7894,7 +7887,7 @@
    "cash": 5000.0,
    "equity": 5000.0,
    "pnl_realizado": 0.0,
-   "last_bar_date": "2026-12-04",
+   "last_bar_date": "2026-12-07",
    "abiertas": [],
    "cerrados": []
   }
