@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:42:07",
+ "updated": "2026-12-10T14:38:29",
  "creado": "2026-10-22",
  "libros": {
   "principal": {
@@ -704,7 +704,7 @@
    "cash": 1622.2,
    "equity": 1622.2,
    "pnl_realizado": 622.2,
-   "last_bar_date": "2026-12-08",
+   "last_bar_date": "2026-12-09",
    "abiertas": [],
    "cerrados": [
     {
@@ -750,9 +750,9 @@
    "titulo": "Libro PISO rebote multi-acci\u00f3n (papel)",
    "archivado": false,
    "cash": 9546.6,
-   "equity": 9849.1,
+   "equity": 9891.6,
    "pnl_realizado": 356.6,
-   "last_bar_date": "2026-12-08",
+   "last_bar_date": "2026-12-09",
    "abiertas": [
     {
      "symbol": "ADM",
@@ -767,9 +767,9 @@
      "entry_date": "2026-11-18",
      "entry_spot": 67.77999877929688,
      "expiry": "2026-12-18",
-     "dte": 9,
-     "mark": 0.19,
-     "pnl_abierto": -166.0,
+     "dte": 8,
+     "mark": 0.16,
+     "pnl_abierto": -169.0,
      "target": 3.425
     },
     {
@@ -785,9 +785,9 @@
      "entry_date": "2026-12-01",
      "entry_spot": 199.72000122070312,
      "expiry": "2026-12-18",
-     "dte": 9,
-     "mark": 0.92,
-     "pnl_abierto": -290.5,
+     "dte": 8,
+     "mark": 0.9,
+     "pnl_abierto": -292.5,
      "target": 6.9125
     },
     {
@@ -803,9 +803,9 @@
      "entry_date": "2026-12-04",
      "entry_spot": 91.31999969482422,
      "expiry": "2026-12-24",
-     "dte": 15,
-     "mark": 3.450000000000003,
-     "pnl_abierto": 102.5,
+     "dte": 14,
+     "mark": 3.8900000000000006,
+     "pnl_abierto": 146.5,
      "target": 3.7125
     }
    ],
@@ -927,7 +927,7 @@
    "cash": 9819.56,
    "equity": 9819.56,
    "pnl_realizado": -180.43,
-   "last_bar_date": "2026-12-08",
+   "last_bar_date": "2026-12-09",
    "abiertas": [],
    "cerrados": []
   },
@@ -938,7 +938,7 @@
    "cash": 9969.9,
    "equity": 9969.9,
    "pnl_realizado": 0.0,
-   "last_bar_date": "2026-12-08",
+   "last_bar_date": "2026-12-09",
    "abiertas": [],
    "cerrados": []
   },
@@ -979,7 +979,7 @@
    "cash": 3978.3,
    "equity": 3978.3,
    "pnl_realizado": -1021.7,
-   "last_bar_date": "2026-12-08",
+   "last_bar_date": "2026-12-09",
    "abiertas": [],
    "cerrados": [
     {
@@ -8792,7 +8792,7 @@
    "cash": 5000.0,
    "equity": 5000.0,
    "pnl_realizado": 0.0,
-   "last_bar_date": "2026-12-08",
+   "last_bar_date": "2026-12-09",
    "abiertas": [],
    "cerrados": []
   }
