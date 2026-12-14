@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:42:07",
+ "updated": "2026-12-14T14:38:24",
  "creado": "2026-10-22",
  "libros": {
   "principal": {
@@ -694,11 +694,30 @@
    "key": "rsi20",
    "titulo": "Libro RSI20 (papel) \u2014 sustituye a Mag-7",
    "archivado": false,
-   "cash": 1622.2,
+   "cash": 1537.2,
    "equity": 1622.2,
    "pnl_realizado": 622.2,
-   "last_bar_date": "2026-12-10",
-   "abiertas": [],
+   "last_bar_date": "2026-12-11",
+   "abiertas": [
+    {
+     "symbol": "HBAN",
+     "ticker": "HBAN",
+     "strategy": "RSI20",
+     "side": "call",
+     "k_long": 13.0,
+     "k_short": 16.0,
+     "estructura": null,
+     "shares": null,
+     "debit": 0.8499999999999999,
+     "entry_date": "2026-12-11",
+     "entry_spot": 12.640000343322754,
+     "expiry": "2027-03-19",
+     "dte": 95,
+     "mark": 0.9,
+     "pnl_abierto": 5.0,
+     "target": 1.925
+    }
+   ],
    "cerrados": [
     {
      "symbol": "RDDT",
@@ -742,47 +761,11 @@
    "key": "piso",
    "titulo": "Libro PISO rebote multi-acci\u00f3n (papel)",
    "archivado": false,
-   "cash": 9546.6,
-   "equity": 9906.6,
-   "pnl_realizado": 356.6,
-   "last_bar_date": "2026-12-10",
+   "cash": 9427.9,
+   "equity": 9831.4,
+   "pnl_realizado": -216.1,
+   "last_bar_date": "2026-12-11",
    "abiertas": [
-    {
-     "symbol": "ADM",
-     "ticker": "ADM",
-     "strategy": "PISO",
-     "side": "call",
-     "k_long": 67.5,
-     "k_short": 72.5,
-     "estructura": null,
-     "shares": null,
-     "debit": 1.85,
-     "entry_date": "2026-11-18",
-     "entry_spot": 67.77999877929688,
-     "expiry": "2026-12-18",
-     "dte": 7,
-     "mark": 0.020000000000000004,
-     "pnl_abierto": -183.0,
-     "target": 3.425
-    },
-    {
-     "symbol": "WSM",
-     "ticker": "WSM",
-     "strategy": "PISO",
-     "side": "call",
-     "k_long": 200.0,
-     "k_short": 210.0,
-     "estructura": null,
-     "shares": null,
-     "debit": 3.8249999999999997,
-     "entry_date": "2026-12-01",
-     "entry_spot": 199.72000122070312,
-     "expiry": "2026-12-18",
-     "dte": 7,
-     "mark": 0.15,
-     "pnl_abierto": -367.5,
-     "target": 6.9125
-    },
     {
      "symbol": "COIN",
      "ticker": "COIN",
@@ -796,10 +779,28 @@
      "entry_date": "2026-12-04",
      "entry_spot": 91.31999969482422,
      "expiry": "2026-12-24",
-     "dte": 13,
-     "mark": 2.8999999999999995,
-     "pnl_abierto": 47.5,
+     "dte": 10,
+     "mark": 2.1799999999999997,
+     "pnl_abierto": -24.5,
      "target": 3.7125
+    },
+    {
+     "symbol": "C",
+     "ticker": "C",
+     "strategy": "PISO",
+     "side": "call",
+     "k_long": 108.0,
+     "k_short": 113.0,
+     "estructura": null,
+     "shares": null,
+     "debit": 1.135,
+     "entry_date": "2026-12-11",
+     "entry_spot": 107.68000030517578,
+     "expiry": "2026-12-31",
+     "dte": 17,
+     "mark": 2.01,
+     "pnl_abierto": 87.5,
+     "target": 3.0675
     }
    ],
    "cerrados": [
@@ -910,6 +911,30 @@
      "exit_date": "2026-12-02",
      "motivo": "ganancia_50pct",
      "pnl": 322.4
+    },
+    {
+     "symbol": "ADM",
+     "ticker": "ADM",
+     "side": "call",
+     "k_long": "67.5",
+     "k_short": "72.5",
+     "estructura": null,
+     "entry_date": "2026-11-18",
+     "exit_date": "2026-12-11",
+     "motivo": "salida_7dte",
+     "pnl": -187.6
+    },
+    {
+     "symbol": "WSM",
+     "ticker": "WSM",
+     "side": "call",
+     "k_long": "200.0",
+     "k_short": "210.0",
+     "estructura": null,
+     "entry_date": "2026-12-01",
+     "exit_date": "2026-12-11",
+     "motivo": "salida_7dte",
+     "pnl": -385.1
     }
    ]
   },
@@ -920,7 +945,7 @@
    "cash": 9819.56,
    "equity": 9819.56,
    "pnl_realizado": -180.43,
-   "last_bar_date": "2026-12-10",
+   "last_bar_date": "2026-12-11",
    "abiertas": [],
    "cerrados": []
   },
@@ -931,7 +956,7 @@
    "cash": 9969.9,
    "equity": 9969.9,
    "pnl_realizado": 0.0,
-   "last_bar_date": "2026-12-10",
+   "last_bar_date": "2026-12-11",
    "abiertas": [],
    "cerrados": []
   },
@@ -972,7 +997,7 @@
    "cash": 3978.3,
    "equity": 3978.3,
    "pnl_realizado": -1021.7,
-   "last_bar_date": "2026-12-10",
+   "last_bar_date": "2026-12-11",
    "abiertas": [],
    "cerrados": [
     {
@@ -10249,7 +10274,7 @@
    "cash": 5000.0,
    "equity": 5000.0,
    "pnl_realizado": 0.0,
-   "last_bar_date": "2026-12-10",
+   "last_bar_date": "2026-12-11",
    "abiertas": [],
    "cerrados": []
   }
