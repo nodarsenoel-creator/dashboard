@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:23:33",
+ "updated": "2026-12-24T16:38:31",
  "creado": "2026-10-22",
  "libros": {
   "principal": {
@@ -704,8 +704,8 @@
      "entry_spot": 12.640000343322754,
      "expiry": "2027-03-19",
      "dte": 85,
-     "mark": 0.9750000000000002,
-     "pnl_abierto": 12.5,
+     "mark": 1.025,
+     "pnl_abierto": 17.5,
      "target": 1.925
     },
     {
@@ -722,8 +722,8 @@
      "entry_spot": 59.349998474121094,
      "expiry": "2027-03-19",
      "dte": 85,
-     "mark": 3.0,
-     "pnl_abierto": 102.5,
+     "mark": 3.05,
+     "pnl_abierto": 107.5,
      "target": 3.4875
     },
     {
@@ -837,8 +837,8 @@
      "entry_spot": 107.68000030517578,
      "expiry": "2026-12-31",
      "dte": 7,
-     "mark": 3.5050000000000003,
-     "pnl_abierto": 237.0,
+     "mark": 3.605,
+     "pnl_abierto": 247.0,
      "target": 3.0675
     },
     {
@@ -873,8 +873,8 @@
      "entry_spot": 157.66000366210938,
      "expiry": "2027-01-08",
      "dte": 15,
-     "mark": 1.205,
-     "pnl_abierto": -62.5,
+     "mark": 1.36,
+     "pnl_abierto": -47.0,
      "target": 3.415
     }
    ],
